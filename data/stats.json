@@ -1,6 +1,6 @@
 {
   "totalArticles": 60,
-  "lastUpdate": "2026-11-28",
+  "lastUpdate": "2026-11-29",
   "categories": [
     {
       "category": "research",
@@ -11,16 +11,16 @@
       "count": 15
     },
     {
+      "category": "startup",
+      "count": 7
+    },
+    {
       "category": "hardware",
       "count": 6
     },
     {
-      "category": "startup",
-      "count": 6
-    },
-    {
       "category": "policy",
-      "count": 5
+      "count": 4
     },
     {
       "category": "industry",

@@ -1,23 +1,35 @@
 [
   {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "date": "2026-11-28",
+    "source": "TechCrunch AI",
+    "hotScore": 58.8,
+    "category": "startup",
+    "tags": [
+      "Claude"
+    ],
+    "snippet": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+  },
+  {
     "id": "aHR0cHM6Ly9zcGVjdHJ1",
     "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
     "date": "2026-11-27",
     "source": "IEEE Spectrum",
-    "hotScore": 58.8,
+    "hotScore": 50.8,
     "category": "product",
     "tags": [],
     "snippet": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as on"
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-    "date": "2026-11-27",
-    "source": "The Verge AI",
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "date": "2026-11-28",
+    "source": "TechCrunch AI",
     "hotScore": 50,
-    "category": "product",
+    "category": "policy",
     "tags": [],
-    "snippet": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs "
+    "snippet": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -30,6 +42,16 @@
       "Gemini"
     ],
     "snippet": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "date": "2026-11-28",
+    "source": "TechCrunch AI",
+    "hotScore": 45,
+    "category": "startup",
+    "tags": [],
+    "snippet": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
   },
   {
     "id": "aHR0cHM6Ly93d3cudGhl",
@@ -46,16 +68,6 @@
     "snippet": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, l"
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "date": "2026-11-26",
-    "source": "TechCrunch AI",
-    "hotScore": 44.5,
-    "category": "product",
-    "tags": [],
-    "snippet": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
-  },
-  {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
     "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
     "date": "2026-11-11",
@@ -67,6 +79,16 @@
       "Multimodal"
     ],
     "snippet": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions."
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "date": "2026-11-28",
+    "source": "The Verge AI",
+    "hotScore": 42.5,
+    "category": "product",
+    "tags": [],
+    "snippet": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Phot"
   },
   {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
@@ -81,14 +103,14 @@
     "snippet": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "date": "2026-11-26",
-    "source": "TechCrunch AI",
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+    "date": "2026-11-27",
+    "source": "The Verge AI",
     "hotScore": 42,
-    "category": "hardware",
+    "category": "product",
     "tags": [],
-    "snippet": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
+    "snippet": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs "
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -164,6 +186,16 @@
     "snippet": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works."
   },
   {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+    "date": "2026-11-26",
+    "source": "TechCrunch AI",
+    "hotScore": 38.5,
+    "category": "product",
+    "tags": [],
+    "snippet": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
+  },
+  {
     "id": "aHR0cHM6Ly9zcGVjdHJ1",
     "title": "Why a Computer Scientist Thinks Superintelligence Won’t Happen",
     "date": "2026-11-19",
@@ -174,16 +206,6 @@
       "Safety"
     ],
     "snippet": "Many people were caught off guard this past summer when employees of one of the world’s leading AI companies began casually debating whether their products would lead to human extinction. It started w"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-    "date": "2026-11-26",
-    "source": "The Verge AI",
-    "hotScore": 37,
-    "category": "policy",
-    "tags": [],
-    "snippet": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases"
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -230,14 +252,14 @@
     "snippet": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questio"
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Tidal will start banning AI-generated music next month",
-    "date": "2026-11-24",
-    "source": "The Verge AI",
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+    "date": "2026-11-26",
+    "source": "TechCrunch AI",
     "hotScore": 36,
-    "category": "policy",
+    "category": "hardware",
     "tags": [],
-    "snippet": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per d"
+    "snippet": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
   },
   {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
@@ -260,16 +282,6 @@
       "Agent"
     ],
     "snippet": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new prob"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-    "date": "2026-11-24",
-    "source": "TechCrunch AI",
-    "hotScore": 36,
-    "category": "startup",
-    "tags": [],
-    "snippet": "Anthropic’s post-IPO slump could put pressure on AI startup valuations."
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -382,6 +394,16 @@
   },
   {
     "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+    "date": "2026-11-26",
+    "source": "The Verge AI",
+    "hotScore": 31,
+    "category": "policy",
+    "tags": [],
+    "snippet": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
     "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
     "date": "2026-11-25",
     "source": "The Verge AI",
@@ -475,28 +497,6 @@
     "category": "startup",
     "tags": [],
     "snippet": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-    "date": "2026-11-24",
-    "source": "TechCrunch AI",
-    "hotScore": 31,
-    "category": "policy",
-    "tags": [],
-    "snippet": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-    "date": "2026-11-24",
-    "source": "TechCrunch AI",
-    "hotScore": 31,
-    "category": "product",
-    "tags": [
-      "Agent"
-    ],
-    "snippet": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent."
   },
   {
     "id": "aHR0cHM6Ly9zcGVjdHJ1",

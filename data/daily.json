@@ -1,19 +1,21 @@
 {
-  "lastUpdate": "2026-11-28",
-  "generatedAt": "2026-11-28T08:18:36.592Z",
+  "lastUpdate": "2026-11-29",
+  "generatedAt": "2026-11-29T07:51:07.181Z",
   "count": 2,
   "data": [
     {
-      "id": "aHR0cHM6Ly9zcGVjdHJ1",
-      "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-      "date": "2026-11-27",
-      "source": "IEEE Spectrum",
-      "sourceUrl": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
+      "id": "aHR0cHM6Ly90ZWNoY3J1",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "date": "2026-11-28",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
       "hotScore": 58.8,
-      "category": "product",
-      "tags": [],
+      "category": "startup",
+      "tags": [
+        "Claude"
+      ],
       "content": {
-        "basic": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Companies wanted people who knew how to coax the best answers from large language models (LLMs) by carefully wording instructions, supplying examples, and giving the systems personas or other context. Dinesh Rai Employer: Boston Children’s Hospital Occupation: Clinical AI Engineer Education: Bachelor’s degree in supply-chain management and marketing ",
+        "basic": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
         "highlights": [],
         "scenarios": [],
         "industry": [],
@@ -21,16 +23,16 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGhl",
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "id": "aHR0cHM6Ly9zcGVjdHJ1",
+      "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
       "date": "2026-11-27",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "hotScore": 50,
+      "source": "IEEE Spectrum",
+      "sourceUrl": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
+      "hotScore": 50.8,
       "category": "product",
       "tags": [],
       "content": {
-        "basic": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and select my stop will slow me down enough to miss a bus. I need glanceable information, and I hoped that Android's vibe-coded widget feature could help me out here. It hasn't, to my disappointment, but I still had a good time cooking up other widgets. Google announced the ability",
+        "basic": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Companies wanted people who knew how to coax the best answers from large language models (LLMs) by carefully wording instructions, supplying examples, and giving the systems personas or other context. Dinesh Rai Employer: Boston Children’s Hospital Occupation: Clinical AI Engineer Education: Bachelor’s degree in supply-chain management and marketing ",
         "highlights": [],
         "scenarios": [],
         "industry": [],

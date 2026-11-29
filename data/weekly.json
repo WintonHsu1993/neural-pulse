@@ -4,18 +4,39 @@
     "to": "2026-12-01"
   },
   "weekKey": "2026-W48",
-  "lastUpdate": "2026-11-28",
-  "generatedAt": "2026-11-28T08:18:36.592Z",
+  "lastUpdate": "2026-11-29",
+  "generatedAt": "2026-11-29T07:51:07.181Z",
   "count": 5,
   "data": [
     {
-      "id": "aHR0cHM6Ly9zcGVjdHJ1",
+      "id": "aHR0cHM6Ly90ZWNoY3J1",
       "rank": 1,
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "date": "2026-11-28",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "hotScore": 58.8,
+      "category": "startup",
+      "tags": [
+        "Claude"
+      ],
+      "week_key": "2026-W48",
+      "content": {
+        "basic": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9zcGVjdHJ1",
+      "rank": 2,
       "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
       "date": "2026-11-27",
       "source": "IEEE Spectrum",
       "sourceUrl": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-      "hotScore": 58.8,
+      "hotScore": 50.8,
       "category": "product",
       "tags": [],
       "week_key": "2026-W48",
@@ -28,18 +49,18 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGhl",
-      "rank": 2,
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "date": "2026-11-27",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "id": "aHR0cHM6Ly90ZWNoY3J1",
+      "rank": 3,
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "date": "2026-11-28",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "hotScore": 50,
-      "category": "product",
+      "category": "policy",
       "tags": [],
       "week_key": "2026-W48",
       "content": {
-        "basic": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and select my stop will slow me down enough to miss a bus. I need glanceable information, and I hoped that Android's vibe-coded widget feature could help me out here. It hasn't, to my disappointment, but I still had a good time cooking up other widgets. Google announced the ability",
+        "basic": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
         "highlights": [],
         "scenarios": [],
         "industry": [],
@@ -48,7 +69,7 @@
     },
     {
       "id": "aHR0cHM6Ly93d3cud2ly",
-      "rank": 3,
+      "rank": 4,
       "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
       "date": "2026-11-25",
       "source": "Wired",
@@ -66,41 +87,18 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGhl",
-      "rank": 4,
-      "title": "Has vibe coding made open source the new normal for synths?",
-      "date": "2026-11-25",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-      "hotScore": 44.8,
-      "category": "industry",
-      "tags": [
-        "Claude",
-        "OpenSource",
-        "Agent"
-      ],
-      "week_key": "2026-W48",
-      "content": {
-        "basic": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding community. In the last several weeks, as it's become clear that no piece of music gear is safe from Claude and a subreddit full of curious tinkerers, companies have begun making more and more of their devices open source. The biggest name to decide \"if you can't beat 'em, join 'em\" is inMusic, the parent company of Akai, Mo",
-        "highlights": [],
-        "scenarios": [],
-        "industry": [],
-        "future": []
-      }
-    },
-    {
       "id": "aHR0cHM6Ly90ZWNoY3J1",
       "rank": 5,
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "date": "2026-11-26",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "date": "2026-11-28",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "hotScore": 44.5,
-      "category": "product",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "hotScore": 45,
+      "category": "startup",
       "tags": [],
       "week_key": "2026-W48",
       "content": {
-        "basic": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+        "basic": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
         "highlights": [],
         "scenarios": [],
         "industry": [],
