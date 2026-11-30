@@ -1,14 +1,14 @@
 {
-  "totalArticles": 60,
-  "lastUpdate": "2026-11-29",
+  "totalArticles": 61,
+  "lastUpdate": "2026-11-30",
   "categories": [
     {
       "category": "research",
-      "count": 17
+      "count": 15
     },
     {
       "category": "product",
-      "count": 15
+      "count": 14
     },
     {
       "category": "startup",
@@ -20,7 +20,11 @@
     },
     {
       "category": "policy",
-      "count": 4
+      "count": 5
+    },
+    {
+      "category": "tech",
+      "count": 2
     },
     {
       "category": "industry",
@@ -42,7 +46,11 @@
     },
     {
       "source": "IEEE Spectrum",
-      "count": 8
+      "count": 6
+    },
+    {
+      "source": "Wired",
+      "count": 2
     }
   ]
 }

@@ -4,18 +4,59 @@
     "to": "2026-12-01"
   },
   "weekKey": "2026-W48",
-  "lastUpdate": "2026-11-29",
-  "generatedAt": "2026-11-29T07:51:07.181Z",
+  "lastUpdate": "2026-11-30",
+  "generatedAt": "2026-11-30T08:53:10.220Z",
   "count": 5,
   "data": [
     {
-      "id": "aHR0cHM6Ly90ZWNoY3J1",
+      "id": "aHR0cHM6Ly93d3cud2ly",
       "rank": 1,
+      "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
+      "date": "2026-11-30",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "hotScore": 70,
+      "category": "tech",
+      "tags": [
+        "GPT",
+        "Claude"
+      ],
+      "week_key": "2026-W48",
+      "content": {
+        "basic": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cud2ly",
+      "rank": 2,
+      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "date": "2026-11-30",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "hotScore": 57.5,
+      "category": "tech",
+      "tags": [],
+      "week_key": "2026-W48",
+      "content": {
+        "basic": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly90ZWNoY3J1",
+      "rank": 3,
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "date": "2026-11-28",
       "source": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "hotScore": 58.8,
+      "hotScore": 50.8,
       "category": "startup",
       "tags": [
         "Claude"
@@ -30,56 +71,18 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9zcGVjdHJ1",
-      "rank": 2,
-      "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-      "date": "2026-11-27",
-      "source": "IEEE Spectrum",
-      "sourceUrl": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-      "hotScore": 50.8,
-      "category": "product",
-      "tags": [],
-      "week_key": "2026-W48",
-      "content": {
-        "basic": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Companies wanted people who knew how to coax the best answers from large language models (LLMs) by carefully wording instructions, supplying examples, and giving the systems personas or other context. Dinesh Rai Employer: Boston Children’s Hospital Occupation: Clinical AI Engineer Education: Bachelor’s degree in supply-chain management and marketing ",
-        "highlights": [],
-        "scenarios": [],
-        "industry": [],
-        "future": []
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly90ZWNoY3J1",
-      "rank": 3,
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "date": "2026-11-28",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "hotScore": 50,
+      "id": "aHR0cHM6Ly93d3cudGhl",
+      "rank": 4,
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "date": "2026-11-29",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "hotScore": 47.5,
       "category": "policy",
       "tags": [],
       "week_key": "2026-W48",
       "content": {
-        "basic": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-        "highlights": [],
-        "scenarios": [],
-        "industry": [],
-        "future": []
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cud2ly",
-      "rank": 4,
-      "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
-      "date": "2026-11-25",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid/",
-      "hotScore": 46.3,
-      "category": "tech",
-      "tags": [],
-      "week_key": "2026-W48",
-      "content": {
-        "basic": "The “hardest remaining problem in classical physics” gets a boost from terabytes of crowdsourced data and new ways of using machine learning and AI.",
+        "basic": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. He is expected to face intense questioning bout his relationship with Alice Huang, a suspected Chinese spy, and the company's sale of chips to intermediaries who may have been smuggling them to China. On",
         "highlights": [],
         "scenarios": [],
         "industry": [],
@@ -89,16 +92,16 @@
     {
       "id": "aHR0cHM6Ly90ZWNoY3J1",
       "rank": 5,
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "date": "2026-11-28",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "date": "2026-11-29",
       "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
       "hotScore": 45,
       "category": "startup",
       "tags": [],
       "week_key": "2026-W48",
       "content": {
-        "basic": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+        "basic": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
         "highlights": [],
         "scenarios": [],
         "industry": [],

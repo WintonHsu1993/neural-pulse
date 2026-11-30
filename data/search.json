@@ -1,10 +1,33 @@
 [
   {
+    "id": "aHR0cHM6Ly93d3cud2ly",
+    "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
+    "date": "2026-11-30",
+    "source": "Wired",
+    "hotScore": 70,
+    "category": "tech",
+    "tags": [
+      "GPT",
+      "Claude"
+    ],
+    "snippet": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cud2ly",
+    "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+    "date": "2026-11-30",
+    "source": "Wired",
+    "hotScore": 57.5,
+    "category": "tech",
+    "tags": [],
+    "snippet": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tool"
+  },
+  {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
     "date": "2026-11-28",
     "source": "TechCrunch AI",
-    "hotScore": 58.8,
+    "hotScore": 50.8,
     "category": "startup",
     "tags": [
       "Claude"
@@ -12,46 +35,24 @@
     "snippet": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1",
-    "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-    "date": "2026-11-27",
-    "source": "IEEE Spectrum",
-    "hotScore": 50.8,
-    "category": "product",
-    "tags": [],
-    "snippet": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as on"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "date": "2026-11-28",
-    "source": "TechCrunch AI",
-    "hotScore": 50,
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Jensen Huang scheduled to testify before Congress this week",
+    "date": "2026-11-29",
+    "source": "The Verge AI",
+    "hotScore": 47.5,
     "category": "policy",
     "tags": [],
-    "snippet": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "A more tailored Google Search that’s uniquely yours",
-    "date": "2026-11-23",
-    "source": "Google AI Blog",
-    "hotScore": 47.3,
-    "category": "hardware",
-    "tags": [
-      "Gemini"
-    ],
-    "snippet": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
+    "snippet": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees i"
   },
   {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "date": "2026-11-28",
+    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "date": "2026-11-29",
     "source": "TechCrunch AI",
     "hotScore": 45,
     "category": "startup",
     "tags": [],
-    "snippet": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+    "snippet": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
   },
   {
     "id": "aHR0cHM6Ly93d3cudGhl",
@@ -68,6 +69,16 @@
     "snippet": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, l"
   },
   {
+    "id": "aHR0cHM6Ly9zcGVjdHJ1",
+    "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
+    "date": "2026-11-27",
+    "source": "IEEE Spectrum",
+    "hotScore": 44.8,
+    "category": "product",
+    "tags": [],
+    "snippet": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as on"
+  },
+  {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
     "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
     "date": "2026-11-11",
@@ -81,14 +92,24 @@
     "snippet": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions."
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-    "date": "2026-11-28",
-    "source": "The Verge AI",
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "date": "2026-11-29",
+    "source": "TechCrunch AI",
     "hotScore": 42.5,
-    "category": "product",
+    "category": "startup",
     "tags": [],
-    "snippet": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Phot"
+    "snippet": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "date": "2026-11-29",
+    "source": "TechCrunch AI",
+    "hotScore": 42.5,
+    "category": "startup",
+    "tags": [],
+    "snippet": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
   },
   {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
@@ -103,14 +124,26 @@
     "snippet": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-    "date": "2026-11-27",
-    "source": "The Verge AI",
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "date": "2026-11-28",
+    "source": "TechCrunch AI",
     "hotScore": 42,
-    "category": "product",
+    "category": "policy",
     "tags": [],
-    "snippet": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs "
+    "snippet": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+  },
+  {
+    "id": "aHR0cHM6Ly9ibG9nLmdv",
+    "title": "A more tailored Google Search that’s uniquely yours",
+    "date": "2026-11-23",
+    "source": "Google AI Blog",
+    "hotScore": 41.3,
+    "category": "hardware",
+    "tags": [
+      "Gemini"
+    ],
+    "snippet": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -208,6 +241,16 @@
     "snippet": "Many people were caught off guard this past summer when employees of one of the world’s leading AI companies began casually debating whether their products would lead to human extinction. It started w"
   },
   {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "date": "2026-11-28",
+    "source": "TechCrunch AI",
+    "hotScore": 37,
+    "category": "startup",
+    "tags": [],
+    "snippet": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+  },
+  {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
     "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
     "date": "2026-11-10",
@@ -231,6 +274,16 @@
   },
   {
     "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+    "date": "2026-11-27",
+    "source": "The Verge AI",
+    "hotScore": 36,
+    "category": "product",
+    "tags": [],
+    "snippet": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs "
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
     "title": "Amazon is reportedly in talks to end Muse AI shopping block",
     "date": "2026-11-25",
     "source": "The Verge AI",
@@ -240,16 +293,6 @@
       "Agent"
     ],
     "snippet": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center "
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-    "date": "2026-11-24",
-    "source": "The Verge AI",
-    "hotScore": 36,
-    "category": "startup",
-    "tags": [],
-    "snippet": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questio"
   },
   {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
@@ -272,18 +315,6 @@
     "snippet": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model devel"
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Even the best AI agents struggle with everyday life",
-    "date": "2026-11-24",
-    "source": "TechCrunch AI",
-    "hotScore": 36,
-    "category": "research",
-    "tags": [
-      "Agent"
-    ],
-    "snippet": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new prob"
-  },
-  {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
     "title": "Walter Isaacson on curiosity and creativity in the AI age.",
     "date": "2026-11-19",
@@ -302,6 +333,16 @@
     "category": "product",
     "tags": [],
     "snippet": "Here are Google’s latest AI updates from October 2026"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "date": "2026-11-28",
+    "source": "The Verge AI",
+    "hotScore": 34.5,
+    "category": "product",
+    "tags": [],
+    "snippet": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Phot"
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -369,18 +410,6 @@
       "Reasoning"
     ],
     "snippet": "The idea of computing with light has been around for over 70 years, but until recently it’s remained largely in the realm of research. Over the past few years, though, optical computing has emerged as"
-  },
-  {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1",
-    "title": "AI Agents Are Testing the Limits of Zero-Trust Security",
-    "date": "2026-11-09",
-    "source": "IEEE Spectrum",
-    "hotScore": 32.5,
-    "category": "product",
-    "tags": [
-      "Agent"
-    ],
-    "snippet": "This article is brought to you by Queen’s University Belfast. Several teams around the globe are leveraging AI by creating a task force of agents managed by an orchestrator and creating applications t"
   },
   {
     "id": "aHR0cHM6Ly9zcGVjdHJ1",
@@ -477,28 +506,6 @@
     "snippet": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse."
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-    "date": "2026-11-24",
-    "source": "TechCrunch AI",
-    "hotScore": 31,
-    "category": "startup",
-    "tags": [
-      "Agent"
-    ],
-    "snippet": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-    "date": "2026-11-24",
-    "source": "TechCrunch AI",
-    "hotScore": 31,
-    "category": "startup",
-    "tags": [],
-    "snippet": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data."
-  },
-  {
     "id": "aHR0cHM6Ly9zcGVjdHJ1",
     "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
     "date": "2026-11-16",
@@ -539,15 +546,5 @@
     "category": "hardware",
     "tags": [],
     "snippet": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-    "date": "2026-11-25",
-    "source": "TechCrunch AI",
-    "hotScore": 28.5,
-    "category": "hardware",
-    "tags": [],
-    "snippet": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurance"
   }
 ]

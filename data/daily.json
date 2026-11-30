@@ -1,21 +1,22 @@
 {
-  "lastUpdate": "2026-11-29",
-  "generatedAt": "2026-11-29T07:51:07.181Z",
+  "lastUpdate": "2026-11-30",
+  "generatedAt": "2026-11-30T08:53:10.219Z",
   "count": 2,
   "data": [
     {
-      "id": "aHR0cHM6Ly90ZWNoY3J1",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "date": "2026-11-28",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "hotScore": 58.8,
-      "category": "startup",
+      "id": "aHR0cHM6Ly93d3cud2ly",
+      "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
+      "date": "2026-11-30",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "hotScore": 70,
+      "category": "tech",
       "tags": [
+        "GPT",
         "Claude"
       ],
       "content": {
-        "basic": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "basic": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
         "highlights": [],
         "scenarios": [],
         "industry": [],
@@ -23,16 +24,16 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9zcGVjdHJ1",
-      "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-      "date": "2026-11-27",
-      "source": "IEEE Spectrum",
-      "sourceUrl": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-      "hotScore": 50.8,
-      "category": "product",
+      "id": "aHR0cHM6Ly93d3cud2ly",
+      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "date": "2026-11-30",
+      "source": "Wired",
+      "sourceUrl": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "hotScore": 57.5,
+      "category": "tech",
       "tags": [],
       "content": {
-        "basic": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Companies wanted people who knew how to coax the best answers from large language models (LLMs) by carefully wording instructions, supplying examples, and giving the systems personas or other context. Dinesh Rai Employer: Boston Children’s Hospital Occupation: Clinical AI Engineer Education: Bachelor’s degree in supply-chain management and marketing ",
+        "basic": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
         "highlights": [],
         "scenarios": [],
         "industry": [],
