@@ -1,72 +1,361 @@
 [
   {
-    "id": "aHR0cHM6Ly93d3cud2ly",
-    "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
-    "date": "2026-11-30",
-    "source": "Wired",
-    "hotScore": 70,
-    "category": "tech",
-    "tags": [
-      "GPT",
-      "Claude"
-    ],
-    "snippet": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?"
+    "id": "aHR0cHM6Ly93d3cudGVj",
+    "title": "The Download: AI’s impacts on cryptography and medicine",
+    "date": "2026-12-01",
+    "source": "MIT Technology Review",
+    "hotScore": 65.5,
+    "category": "research",
+    "tags": [],
+    "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fin"
   },
   {
-    "id": "aHR0cHM6Ly93d3cud2ly",
-    "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-    "date": "2026-11-30",
-    "source": "Wired",
-    "hotScore": 57.5,
-    "category": "tech",
+    "id": "aHR0cHM6Ly93d3cudGVj",
+    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+    "date": "2026-12-01",
+    "source": "MIT Technology Review",
+    "hotScore": 60.5,
+    "category": "research",
     "tags": [],
-    "snippet": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tool"
+    "snippet": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which com"
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+    "date": "2026-11-30",
+    "source": "TechCrunch AI",
+    "hotScore": 60,
+    "category": "policy",
+    "tags": [],
+    "snippet": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGVj",
+    "title": "Raising the stakes for enterprise networks with AI modernization",
+    "date": "2026-12-01",
+    "source": "MIT Technology Review",
+    "hotScore": 59.3,
+    "category": "hardware",
+    "tags": [
+      "Agent"
+    ],
+    "snippet": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is add"
+  },
+  {
+    "id": "aHR0cHM6Ly9ibG9nLmdv",
+    "title": "How agents are reshaping software engineering",
+    "date": "2026-11-30",
+    "source": "Google AI Blog",
+    "hotScore": 58.8,
+    "category": "research",
+    "tags": [
+      "Gemini",
+      "Agent"
+    ],
+    "snippet": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+    "date": "2026-12-01",
+    "source": "The Verge AI",
+    "hotScore": 58,
+    "category": "product",
+    "tags": [],
+    "snippet": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said i"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+    "date": "2026-12-01",
+    "source": "The Verge AI",
+    "hotScore": 56.8,
+    "category": "hardware",
+    "tags": [],
+    "snippet": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers "
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+    "date": "2026-11-30",
+    "source": "The Verge AI",
+    "hotScore": 56.3,
+    "category": "product",
+    "tags": [
+      "GPT",
+      "Multimodal"
+    ],
+    "snippet": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming th"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+    "date": "2026-11-30",
+    "source": "The Verge AI",
+    "hotScore": 55,
+    "category": "product",
+    "tags": [],
+    "snippet": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"ac"
+  },
+  {
+    "id": "aHR0cHM6Ly9hcnN0ZWNo",
+    "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+    "date": "2026-11-30",
+    "source": "Ars Technica",
+    "hotScore": 55,
+    "category": "hardware",
+    "tags": [],
+    "snippet": "The former AI partners are trading accusations as they prepare to compete in hardware."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Google backtracks on controversial AI training policy",
+    "date": "2026-11-30",
+    "source": "TechCrunch AI",
+    "hotScore": 53.8,
+    "category": "policy",
+    "tags": [],
+    "snippet": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "date": "2026-11-30",
+    "source": "TechCrunch AI",
+    "hotScore": 53.8,
+    "category": "policy",
+    "tags": [],
+    "snippet": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
+  },
+  {
+    "id": "aHR0cHM6Ly9ibG9nLmdv",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "date": "2026-11-30",
+    "source": "Google AI Blog",
+    "hotScore": 53.8,
+    "category": "product",
+    "tags": [],
+    "snippet": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+  },
+  {
+    "id": "aHR0cHM6Ly9hcnN0ZWNo",
+    "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+    "date": "2026-11-30",
+    "source": "Ars Technica",
+    "hotScore": 53.8,
+    "category": "policy",
+    "tags": [
+      "Safety"
+    ],
+    "snippet": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\""
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Google expands its tools for publishers as search traffic dries up",
+    "date": "2026-12-01",
+    "source": "TechCrunch AI",
+    "hotScore": 53,
+    "category": "product",
+    "tags": [],
+    "snippet": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Huang defends China chip strategy, denies national security violations",
+    "date": "2026-12-01",
+    "source": "TechCrunch AI",
+    "hotScore": 53,
+    "category": "policy",
+    "tags": [],
+    "snippet": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset ami"
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+    "date": "2026-12-01",
+    "source": "TechCrunch AI",
+    "hotScore": 53,
+    "category": "startup",
+    "tags": [],
+    "snippet": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals"
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+    "date": "2026-12-01",
+    "source": "TechCrunch AI",
+    "hotScore": 53,
+    "category": "startup",
+    "tags": [],
+    "snippet": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+    "date": "2026-12-01",
+    "source": "TechCrunch AI",
+    "hotScore": 53,
+    "category": "startup",
+    "tags": [],
+    "snippet": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
+  },
+  {
+    "id": "aHR0cHM6Ly9zcGVjdHJ1",
+    "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
+    "date": "2026-12-01",
+    "source": "IEEE Spectrum",
+    "hotScore": 53,
+    "category": "product",
+    "tags": [],
+    "snippet": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous:"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+    "date": "2026-12-01",
+    "source": "The Verge AI",
+    "hotScore": 50.5,
+    "category": "policy",
+    "tags": [],
+    "snippet": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capito"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Anthropic says its AI hasn’t broken current encryption standards",
+    "date": "2026-11-30",
+    "source": "The Verge AI",
+    "hotScore": 50,
+    "category": "research",
+    "tags": [],
+    "snippet": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. T"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+    "date": "2026-11-30",
+    "source": "The Verge AI",
+    "hotScore": 50,
+    "category": "product",
+    "tags": [],
+    "snippet": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei la"
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+    "date": "2026-11-30",
+    "source": "TechCrunch AI",
+    "hotScore": 50,
+    "category": "startup",
+    "tags": [],
+    "snippet": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+    "date": "2026-11-30",
+    "source": "The Verge AI",
+    "hotScore": 48.8,
+    "category": "policy",
+    "tags": [],
+    "snippet": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most a"
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "date": "2026-11-30",
+    "source": "TechCrunch AI",
+    "hotScore": 47.5,
+    "category": "startup",
+    "tags": [],
+    "snippet": "The eight-month-old startup raised a $200 million Series A led by Coatue."
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "The College Board says SAT test taker data was breached with help from AI",
+    "date": "2026-11-30",
+    "source": "The Verge AI",
+    "hotScore": 45,
+    "category": "product",
+    "tags": [],
+    "snippet": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earli"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+    "date": "2026-11-30",
+    "source": "The Verge AI",
+    "hotScore": 45,
+    "category": "product",
+    "tags": [
+      "Agent"
+    ],
+    "snippet": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Qui"
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+    "date": "2026-11-30",
+    "source": "TechCrunch AI",
+    "hotScore": 45,
+    "category": "startup",
+    "tags": [],
+    "snippet": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+    "date": "2026-11-30",
+    "source": "TechCrunch AI",
+    "hotScore": 45,
+    "category": "hardware",
+    "tags": [],
+    "snippet": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+    "date": "2026-11-30",
+    "source": "TechCrunch AI",
+    "hotScore": 45,
+    "category": "policy",
+    "tags": [],
+    "snippet": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "This startup uses AI to predict building and bridge collapses from space",
+    "date": "2026-11-30",
+    "source": "TechCrunch AI",
+    "hotScore": 45,
+    "category": "startup",
+    "tags": [
+      "Multimodal"
+    ],
+    "snippet": "Caelus Space uses AI and satellite images to detect tiny structural shifts."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "date": "2026-11-30",
+    "source": "TechCrunch AI",
+    "hotScore": 45,
+    "category": "product",
+    "tags": [
+      "Agent"
+    ],
+    "snippet": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools."
   },
   {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
     "date": "2026-11-28",
     "source": "TechCrunch AI",
-    "hotScore": 50.8,
+    "hotScore": 44.8,
     "category": "startup",
     "tags": [
       "Claude"
     ],
     "snippet": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Jensen Huang scheduled to testify before Congress this week",
-    "date": "2026-11-29",
-    "source": "The Verge AI",
-    "hotScore": 47.5,
-    "category": "policy",
-    "tags": [],
-    "snippet": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees i"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-    "date": "2026-11-29",
-    "source": "TechCrunch AI",
-    "hotScore": 45,
-    "category": "startup",
-    "tags": [],
-    "snippet": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Has vibe coding made open source the new normal for synths?",
-    "date": "2026-11-25",
-    "source": "The Verge AI",
-    "hotScore": 44.8,
-    "category": "industry",
-    "tags": [
-      "Claude",
-      "OpenSource",
-      "Agent"
-    ],
-    "snippet": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, l"
   },
   {
     "id": "aHR0cHM6Ly9zcGVjdHJ1",
@@ -77,6 +366,16 @@
     "category": "product",
     "tags": [],
     "snippet": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as on"
+  },
+  {
+    "id": "aHR0cHM6Ly9zcGVjdHJ1",
+    "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
+    "date": "2026-11-29",
+    "source": "IEEE Spectrum",
+    "hotScore": 44.5,
+    "category": "research",
+    "tags": [],
+    "snippet": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum. Back in 2022, I published a roundup of the most popular Hands On projects from the previous five years. This was pretty"
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -93,45 +392,13 @@
   },
   {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "date": "2026-11-29",
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "date": "2026-11-30",
     "source": "TechCrunch AI",
     "hotScore": 42.5,
-    "category": "startup",
-    "tags": [],
-    "snippet": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "date": "2026-11-29",
-    "source": "TechCrunch AI",
-    "hotScore": 42.5,
-    "category": "startup",
-    "tags": [],
-    "snippet": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-    "date": "2026-11-25",
-    "source": "TechCrunch AI",
-    "hotScore": 42.3,
-    "category": "startup",
-    "tags": [
-      "GPT"
-    ],
-    "snippet": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "date": "2026-11-28",
-    "source": "TechCrunch AI",
-    "hotScore": 42,
     "category": "policy",
     "tags": [],
-    "snippet": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+    "snippet": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -144,18 +411,6 @@
       "Gemini"
     ],
     "snippet": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "How Gemini is changing the game for Golden State's organization and fans.",
-    "date": "2026-11-24",
-    "source": "Google AI Blog",
-    "hotScore": 39.8,
-    "category": "research",
-    "tags": [
-      "Gemini"
-    ],
-    "snippet": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news."
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -219,16 +474,6 @@
     "snippet": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works."
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "date": "2026-11-26",
-    "source": "TechCrunch AI",
-    "hotScore": 38.5,
-    "category": "product",
-    "tags": [],
-    "snippet": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
-  },
-  {
     "id": "aHR0cHM6Ly9zcGVjdHJ1",
     "title": "Why a Computer Scientist Thinks Superintelligence Won’t Happen",
     "date": "2026-11-19",
@@ -242,13 +487,13 @@
   },
   {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "date": "2026-11-28",
+    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "date": "2026-11-29",
     "source": "TechCrunch AI",
     "hotScore": 37,
     "category": "startup",
     "tags": [],
-    "snippet": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+    "snippet": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -273,48 +518,6 @@
     "snippet": "Engineering teams are moving at breakneck speed to integrate artificial intelligence, but they are running into a formidable new barrier: compliance issues. Translating high-level AI ethics, governanc"
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-    "date": "2026-11-27",
-    "source": "The Verge AI",
-    "hotScore": 36,
-    "category": "product",
-    "tags": [],
-    "snippet": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs "
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-    "date": "2026-11-25",
-    "source": "The Verge AI",
-    "hotScore": 36,
-    "category": "product",
-    "tags": [
-      "Agent"
-    ],
-    "snippet": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center "
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "date": "2026-11-26",
-    "source": "TechCrunch AI",
-    "hotScore": 36,
-    "category": "hardware",
-    "tags": [],
-    "snippet": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-    "date": "2026-11-25",
-    "source": "TechCrunch AI",
-    "hotScore": 36,
-    "category": "research",
-    "tags": [],
-    "snippet": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model devel"
-  },
-  {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
     "title": "Walter Isaacson on curiosity and creativity in the AI age.",
     "date": "2026-11-19",
@@ -333,218 +536,5 @@
     "category": "product",
     "tags": [],
     "snippet": "Here are Google’s latest AI updates from October 2026"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-    "date": "2026-11-28",
-    "source": "The Verge AI",
-    "hotScore": 34.5,
-    "category": "product",
-    "tags": [],
-    "snippet": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Phot"
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "The Gemini app is now available on lower-memory Android devices.",
-    "date": "2026-11-18",
-    "source": "Google AI Blog",
-    "hotScore": 33.8,
-    "category": "product",
-    "tags": [
-      "Gemini",
-      "Multimodal"
-    ],
-    "snippet": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today."
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-    "date": "2026-11-05",
-    "source": "Google AI Blog",
-    "hotScore": 33.8,
-    "category": "research",
-    "tags": [
-      "Gemini"
-    ],
-    "snippet": "Gemini Omni 1.2 Flash brings native 15-second video generation and editing, stronger consistency, and 30% lower pricing."
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "New Ask Maps features to help with holiday travel and prep",
-    "date": "2026-11-16",
-    "source": "Google AI Blog",
-    "hotScore": 32.5,
-    "category": "product",
-    "tags": [],
-    "snippet": "Plan holiday road trips, get route tips, find local appointments, and search your saved lists with new Ask Maps features."
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "Experience the art and legacy of Dr. Esther Mahlangu",
-    "date": "2026-11-11",
-    "source": "Google AI Blog",
-    "hotScore": 32.5,
-    "category": "research",
-    "tags": [],
-    "snippet": "A new online archive of Esther Mahlangu’s life and art is now on Google Arts & Culture."
-  },
-  {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1",
-    "title": "I Don’t Trust Visual Recordings Anymore. But One Day I Will Again",
-    "date": "2026-11-20",
-    "source": "IEEE Spectrum",
-    "hotScore": 32.5,
-    "category": "product",
-    "tags": [],
-    "snippet": "In March of this year, a flurry of emails and text messages from a half dozen reporters around the world disrupted my quiet Saturday morning. An Iranian news agency had aired a week-old video of what "
-  },
-  {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1",
-    "title": "AI Is Giving Optical Computing Another Shot",
-    "date": "2026-11-17",
-    "source": "IEEE Spectrum",
-    "hotScore": 32.5,
-    "category": "research",
-    "tags": [
-      "Reasoning"
-    ],
-    "snippet": "The idea of computing with light has been around for over 70 years, but until recently it’s remained largely in the realm of research. Over the past few years, though, optical computing has emerged as"
-  },
-  {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1",
-    "title": "Community-Focused Academic Brings AI Tools to Colorado Farmers",
-    "date": "2026-11-19",
-    "source": "IEEE Spectrum",
-    "hotScore": 31.3,
-    "category": "research",
-    "tags": [],
-    "snippet": "Many farmers and ranchers in eastern Colorado are curious about artificial intelligence, but they don’t have a local tech-savvy person to show them how to use it. Xue “Alice” Dong has made that her jo"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-    "date": "2026-11-26",
-    "source": "The Verge AI",
-    "hotScore": 31,
-    "category": "policy",
-    "tags": [],
-    "snippet": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-    "date": "2026-11-25",
-    "source": "The Verge AI",
-    "hotScore": 31,
-    "category": "product",
-    "tags": [],
-    "snippet": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows "
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-    "date": "2026-11-25",
-    "source": "The Verge AI",
-    "hotScore": 31,
-    "category": "hardware",
-    "tags": [],
-    "snippet": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several ot"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Nothing offers a full look at its AI earbuds and charging case",
-    "date": "2026-11-25",
-    "source": "The Verge AI",
-    "hotScore": 31,
-    "category": "product",
-    "tags": [],
-    "snippet": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcri"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-    "date": "2026-11-25",
-    "source": "TechCrunch AI",
-    "hotScore": 31,
-    "category": "research",
-    "tags": [
-      "Safety"
-    ],
-    "snippet": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional develop"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-    "date": "2026-11-25",
-    "source": "TechCrunch AI",
-    "hotScore": 31,
-    "category": "policy",
-    "tags": [],
-    "snippet": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-    "date": "2026-11-25",
-    "source": "TechCrunch AI",
-    "hotScore": 31,
-    "category": "hardware",
-    "tags": [],
-    "snippet": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to deve"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-    "date": "2026-11-25",
-    "source": "TechCrunch AI",
-    "hotScore": 31,
-    "category": "startup",
-    "tags": [
-      "Agent"
-    ],
-    "snippet": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse."
-  },
-  {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1",
-    "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
-    "date": "2026-11-16",
-    "source": "IEEE Spectrum",
-    "hotScore": 30,
-    "category": "research",
-    "tags": [
-      "Robotics"
-    ],
-    "snippet": "I am practicing brain surgery on a patient lying 6 meters away, out of my sight and reach. I press a foot pedal, activating the controller in my hand, and carefully steer a thin flexible tube called a"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Jensen Huang reportedly tells Nvidia staff it&#8217;s ‘not true’ Trump got him rehired",
-    "date": "2026-11-24",
-    "source": "The Verge AI",
-    "hotScore": 28.5,
-    "category": "hardware",
-    "tags": [],
-    "snippet": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders hel"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-    "date": "2026-11-25",
-    "source": "TechCrunch AI",
-    "hotScore": 28.5,
-    "category": "hardware",
-    "tags": [],
-    "snippet": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-    "date": "2026-11-25",
-    "source": "TechCrunch AI",
-    "hotScore": 28.5,
-    "category": "hardware",
-    "tags": [],
-    "snippet": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences."
   }
 ]
