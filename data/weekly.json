@@ -4,84 +4,83 @@
     "to": "2026-12-08"
   },
   "weekKey": "2026-W49",
-  "lastUpdate": "2026-12-04",
-  "generatedAt": "2026-12-04T01:22:07.718Z",
+  "lastUpdate": "2026-12-06",
+  "generatedAt": "2026-12-06T08:00:14.271Z",
   "count": 5,
   "data": [
     {
-      "id": "aHR0cHM6Ly90ZWNoY3J1",
+      "id": "aHR0cHM6Ly9zcGVjdHJ1",
       "rank": 1,
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
       "date": "2026-12-04",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "hotScore": 62.5,
-      "category": "hardware",
-      "tags": [],
-      "week_key": "2026-W49",
-      "content": {
-        "basic": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-        "highlights": [],
-        "scenarios": [],
-        "industry": [],
-        "future": []
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly90ZWNoY3J1",
-      "rank": 2,
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "date": "2026-12-04",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "hotScore": 62.5,
-      "category": "policy",
-      "tags": [],
-      "week_key": "2026-W49",
-      "content": {
-        "basic": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-        "highlights": [],
-        "scenarios": [],
-        "industry": [],
-        "future": []
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9ibG9nLmdv",
-      "rank": 3,
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "date": "2026-12-03",
-      "source": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "hotScore": 58.8,
-      "category": "product",
-      "tags": [
-        "Gemini"
-      ],
-      "week_key": "2026-W49",
-      "content": {
-        "basic": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-        "highlights": [],
-        "scenarios": [],
-        "industry": [],
-        "future": []
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly9ibG9nLmdv",
-      "rank": 4,
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "date": "2026-12-03",
-      "source": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "hotScore": 58.8,
+      "source": "IEEE Spectrum",
+      "sourceUrl": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "hotScore": 55.8,
       "category": "research",
       "tags": [
-        "Gemini"
+        "Claude",
+        "Safety"
       ],
       "week_key": "2026-W49",
       "content": {
-        "basic": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+        "basic": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company. Yet in my professional experience, it’s paid the same amount of attention to security issues with its software as its competitors: approximately zero. I’m a researcher focused on security and interpret",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGhl",
+      "rank": 2,
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "date": "2026-12-05",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "hotScore": 55,
+      "category": "research",
+      "tags": [],
+      "week_key": "2026-W49",
+      "content": {
+        "basic": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards. Their joint statement begins: In recent months, while testing unreleased models, researchers at",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly90ZWNoY3J1",
+      "rank": 3,
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "date": "2026-12-05",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "hotScore": 55,
+      "category": "research",
+      "tags": [],
+      "week_key": "2026-W49",
+      "content": {
+        "basic": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly90ZWNoY3J1",
+      "rank": 4,
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "date": "2026-12-05",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "hotScore": 55,
+      "category": "startup",
+      "tags": [],
+      "week_key": "2026-W49",
+      "content": {
+        "basic": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
         "highlights": [],
         "scenarios": [],
         "industry": [],
@@ -91,18 +90,18 @@
     {
       "id": "aHR0cHM6Ly93d3cudGhl",
       "rank": 5,
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "date": "2026-12-03",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "date": "2026-12-05",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "hotScore": 56.3,
+      "sourceUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "hotScore": 50,
       "category": "industry",
       "tags": [
-        "Gemini"
+        "Robotics"
       ],
       "week_key": "2026-W49",
       "content": {
-        "basic": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer Ustwo Games) and Plai have already used Pillowfort to build games. Here's what's available with Pillowfort today, per Google: Start with a plan, your own art, or both: Kick off with a few guided questions about your concept, mechanics, player, and v",
+        "basic": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much",
         "highlights": [],
         "scenarios": [],
         "industry": [],
