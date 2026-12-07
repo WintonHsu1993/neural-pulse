@@ -1,10 +1,32 @@
 [
   {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Apple could build an App Store for AI agents",
+    "date": "2026-12-06",
+    "source": "The Verge AI",
+    "hotScore": 50,
+    "category": "policy",
+    "tags": [
+      "Agent"
+    ],
+    "snippet": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get th"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "YouTube is demonetizing AI music",
+    "date": "2026-12-06",
+    "source": "The Verge AI",
+    "hotScore": 50,
+    "category": "product",
+    "tags": [],
+    "snippet": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from"
+  },
+  {
     "id": "aHR0cHM6Ly9zcGVjdHJ1",
     "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
     "date": "2026-12-04",
     "source": "IEEE Spectrum",
-    "hotScore": 55.8,
+    "hotScore": 49.8,
     "category": "research",
     "tags": [
       "Claude",
@@ -17,7 +39,7 @@
     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
     "date": "2026-12-05",
     "source": "The Verge AI",
-    "hotScore": 55,
+    "hotScore": 47,
     "category": "research",
     "tags": [],
     "snippet": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our"
@@ -27,7 +49,7 @@
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "date": "2026-12-05",
     "source": "TechCrunch AI",
-    "hotScore": 55,
+    "hotScore": 47,
     "category": "research",
     "tags": [],
     "snippet": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
@@ -37,52 +59,30 @@
     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
     "date": "2026-12-05",
     "source": "TechCrunch AI",
-    "hotScore": 55,
+    "hotScore": 47,
     "category": "startup",
     "tags": [],
     "snippet": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-    "date": "2026-12-05",
-    "source": "The Verge AI",
-    "hotScore": 50,
-    "category": "industry",
-    "tags": [
-      "Robotics"
-    ],
-    "snippet": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that c"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGVj",
-    "title": "Here’s how AI is hijacking the drug industry from the inside",
-    "date": "2026-12-04",
-    "source": "MIT Technology Review",
-    "hotScore": 49.5,
-    "category": "research",
-    "tags": [],
-    "snippet": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab "
-  },
-  {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Jensen Huang does not recall",
-    "date": "2026-12-05",
-    "source": "TechCrunch AI",
-    "hotScore": 47.5,
-    "category": "policy",
-    "tags": [],
-    "snippet": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-    "date": "2026-12-05",
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "date": "2026-12-06",
     "source": "TechCrunch AI",
     "hotScore": 45,
     "category": "startup",
     "tags": [],
-    "snippet": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+    "snippet": "Anything is recommending that its app-building customers migrate to rival Replit."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "date": "2026-12-06",
+    "source": "TechCrunch AI",
+    "hotScore": 45,
+    "category": "startup",
+    "tags": [],
+    "snippet": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -110,19 +110,6 @@
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "How agents are reshaping software engineering",
-    "date": "2026-11-30",
-    "source": "Google AI Blog",
-    "hotScore": 44.8,
-    "category": "research",
-    "tags": [
-      "Gemini",
-      "Agent"
-    ],
-    "snippet": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
     "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
     "date": "2026-11-11",
     "source": "Google AI Blog",
@@ -135,80 +122,46 @@
     "snippet": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions."
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-    "date": "2026-12-05",
-    "source": "The Verge AI",
-    "hotScore": 42.5,
-    "category": "industry",
+    "id": "aHR0cHM6Ly93d3cudGVj",
+    "title": "Here’s how AI is hijacking the drug industry from the inside",
+    "date": "2026-12-04",
+    "source": "MIT Technology Review",
+    "hotScore": 43.5,
+    "category": "research",
     "tags": [],
-    "snippet": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents"
+    "snippet": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab "
   },
   {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    "date": "2026-12-05",
+    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "date": "2026-12-06",
+    "source": "TechCrunch AI",
+    "hotScore": 42.5,
+    "category": "startup",
+    "tags": [],
+    "snippet": "This was probably inevitable."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "date": "2026-12-06",
     "source": "TechCrunch AI",
     "hotScore": 42.5,
     "category": "hardware",
     "tags": [],
-    "snippet": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+    "snippet": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
   },
   {
     "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-    "date": "2026-12-03",
+    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "date": "2026-12-05",
     "source": "The Verge AI",
-    "hotScore": 42.3,
+    "hotScore": 42,
     "category": "industry",
     "tags": [
-      "Gemini"
+      "Robotics"
     ],
-    "snippet": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and "
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-    "date": "2026-12-04",
-    "source": "The Verge AI",
-    "hotScore": 42,
-    "category": "policy",
-    "tags": [
-      "Multimodal"
-    ],
-    "snippet": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jense"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "DoorDash systems were hacked using ‘automated AI tools’",
-    "date": "2026-12-04",
-    "source": "The Verge AI",
-    "hotScore": 42,
-    "category": "product",
-    "tags": [],
-    "snippet": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers ac"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "date": "2026-12-04",
-    "source": "TechCrunch AI",
-    "hotScore": 42,
-    "category": "research",
-    "tags": [],
-    "snippet": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "date": "2026-12-04",
-    "source": "TechCrunch AI",
-    "hotScore": 42,
-    "category": "startup",
-    "tags": [
-      "Agent"
-    ],
-    "snippet": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+    "snippet": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that c"
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -253,24 +206,27 @@
     "snippet": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
   },
   {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "We're rolling out a new model training control for Search Services History.",
-    "date": "2026-11-30",
-    "source": "Google AI Blog",
-    "hotScore": 39.8,
-    "category": "product",
-    "tags": [],
-    "snippet": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
-  },
-  {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-    "date": "2026-12-04",
+    "title": "Jensen Huang does not recall",
+    "date": "2026-12-05",
     "source": "TechCrunch AI",
     "hotScore": 39.5,
-    "category": "hardware",
+    "category": "policy",
     "tags": [],
-    "snippet": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+    "snippet": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
+  },
+  {
+    "id": "aHR0cHM6Ly9ibG9nLmdv",
+    "title": "How agents are reshaping software engineering",
+    "date": "2026-11-30",
+    "source": "Google AI Blog",
+    "hotScore": 38.8,
+    "category": "research",
+    "tags": [
+      "Gemini",
+      "Agent"
+    ],
+    "snippet": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -344,18 +300,6 @@
     "snippet": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as on"
   },
   {
-    "id": "aHR0cHM6Ly93d3cud2ly",
-    "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
-    "date": "2026-12-04",
-    "source": "Wired",
-    "hotScore": 38.3,
-    "category": "tech",
-    "tags": [
-      "Gemini"
-    ],
-    "snippet": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour."
-  },
-  {
     "id": "aHR0cHM6Ly9zcGVjdHJ1",
     "title": "Why a Computer Scientist Thinks Superintelligence Won’t Happen",
     "date": "2026-11-19",
@@ -368,16 +312,14 @@
     "snippet": "Many people were caught off guard this past summer when employees of one of the world’s leading AI companies began casually debating whether their products would lead to human extinction. It started w"
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-    "date": "2026-12-04",
-    "source": "The Verge AI",
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "date": "2026-12-05",
+    "source": "TechCrunch AI",
     "hotScore": 37,
-    "category": "industry",
-    "tags": [
-      "Multimodal"
-    ],
-    "snippet": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge AI-generated video isn't real. But how wou"
+    "category": "startup",
+    "tags": [],
+    "snippet": "YouTube stopped short of removing or fully demonetizing AI-generated music."
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -393,6 +335,28 @@
   },
   {
     "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "date": "2026-12-04",
+    "source": "The Verge AI",
+    "hotScore": 36,
+    "category": "policy",
+    "tags": [
+      "Multimodal"
+    ],
+    "snippet": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jense"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "DoorDash systems were hacked using ‘automated AI tools’",
+    "date": "2026-12-04",
+    "source": "The Verge AI",
+    "hotScore": 36,
+    "category": "product",
+    "tags": [],
+    "snippet": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers ac"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
     "title": "Silicon Valley, is this your king?",
     "date": "2026-12-03",
     "source": "The Verge AI",
@@ -404,14 +368,26 @@
     "snippet": "This guy is a genius? Him? | Bloomberg via Getty Images You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't "
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-    "date": "2026-12-03",
-    "source": "The Verge AI",
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "date": "2026-12-04",
+    "source": "TechCrunch AI",
     "hotScore": 36,
-    "category": "product",
+    "category": "research",
     "tags": [],
-    "snippet": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleg"
+    "snippet": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "date": "2026-12-04",
+    "source": "TechCrunch AI",
+    "hotScore": 36,
+    "category": "startup",
+    "tags": [
+      "Agent"
+    ],
+    "snippet": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
   },
   {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
@@ -424,18 +400,6 @@
     "snippet": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nv"
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Dew’s new web browser is an Arc alternative with AI agents",
-    "date": "2026-12-03",
-    "source": "TechCrunch AI",
-    "hotScore": 36,
-    "category": "startup",
-    "tags": [
-      "Agent"
-    ],
-    "snippet": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
-  },
-  {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
     "title": "Walter Isaacson on curiosity and creativity in the AI age.",
     "date": "2026-11-19",
@@ -446,34 +410,34 @@
     "snippet": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode."
   },
   {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+    "date": "2026-12-05",
+    "source": "The Verge AI",
+    "hotScore": 34.5,
+    "category": "industry",
+    "tags": [],
+    "snippet": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents"
+  },
+  {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "date": "2026-12-04",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "date": "2026-12-05",
     "source": "TechCrunch AI",
     "hotScore": 34.5,
     "category": "hardware",
     "tags": [],
-    "snippet": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
+    "snippet": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "date": "2026-12-04",
-    "source": "TechCrunch AI",
-    "hotScore": 34.5,
-    "category": "hardware",
+    "id": "aHR0cHM6Ly9ibG9nLmdv",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "date": "2026-11-30",
+    "source": "Google AI Blog",
+    "hotScore": 33.8,
+    "category": "product",
     "tags": [],
-    "snippet": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "date": "2026-12-04",
-    "source": "TechCrunch AI",
-    "hotScore": 34.5,
-    "category": "policy",
-    "tags": [],
-    "snippet": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
+    "snippet": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -499,6 +463,16 @@
       "Multimodal"
     ],
     "snippet": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+    "date": "2026-12-04",
+    "source": "TechCrunch AI",
+    "hotScore": 33.5,
+    "category": "hardware",
+    "tags": [],
+    "snippet": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
   },
   {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
@@ -549,5 +523,29 @@
     "category": "product",
     "tags": [],
     "snippet": "In March of this year, a flurry of emails and text messages from a half dozen reporters around the world disrupted my quiet Saturday morning. An Iranian news agency had aired a week-old video of what "
+  },
+  {
+    "id": "aHR0cHM6Ly9zcGVjdHJ1",
+    "title": "AI Is Giving Optical Computing Another Shot",
+    "date": "2026-11-17",
+    "source": "IEEE Spectrum",
+    "hotScore": 32.5,
+    "category": "research",
+    "tags": [
+      "Reasoning"
+    ],
+    "snippet": "The idea of computing with light has been around for over 70 years, but until recently it’s remained largely in the realm of research. Over the past few years, though, optical computing has emerged as"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cud2ly",
+    "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
+    "date": "2026-12-04",
+    "source": "Wired",
+    "hotScore": 32.3,
+    "category": "tech",
+    "tags": [
+      "Gemini"
+    ],
+    "snippet": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour."
   }
 ]
