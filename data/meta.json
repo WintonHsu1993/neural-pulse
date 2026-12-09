@@ -1,12 +1,12 @@
 {
-  "lastUpdate": "2026-12-08",
-  "lastUpdateISO": "2026-12-08T11:09:25.254Z",
-  "weekKey": "2026-W49",
+  "lastUpdate": "2026-12-09",
+  "lastUpdateISO": "2026-12-09T11:52:42.479Z",
+  "weekKey": "2026-W50",
   "weekRange": {
-    "from": "2026-12-02",
-    "to": "2026-12-08",
-    "key": "2026-W49"
+    "from": "2026-12-09",
+    "to": "2026-12-15",
+    "key": "2026-W50"
   },
-  "totalFetched": 65,
-  "afterDedup": 65
+  "totalFetched": 68,
+  "afterDedup": 68
 }

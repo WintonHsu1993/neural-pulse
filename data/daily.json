@@ -1,21 +1,21 @@
 {
-  "lastUpdate": "2026-12-08",
-  "generatedAt": "2026-12-08T11:09:25.254Z",
+  "lastUpdate": "2026-12-09",
+  "generatedAt": "2026-12-09T11:52:42.479Z",
   "count": 2,
   "data": [
     {
-      "id": "aHR0cHM6Ly93d3cud2ly",
-      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "id": "aHR0cHM6Ly93d3cudGhl",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
       "date": "2026-12-08",
-      "source": "Wired",
-      "sourceUrl": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-      "hotScore": 62.5,
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "hotScore": 56.3,
       "category": "research",
       "tags": [
-        "Safety"
+        "Claude"
       ],
       "content": {
-        "basic": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+        "basic": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research \"new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols,\" according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, an",
         "highlights": [],
         "scenarios": [],
         "industry": [],
@@ -23,16 +23,16 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9zcGVjdHJ1",
-      "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
-      "date": "2026-12-07",
-      "source": "IEEE Spectrum",
-      "sourceUrl": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
-      "hotScore": 57.5,
-      "category": "research",
+      "id": "aHR0cHM6Ly93d3cudGhl",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "date": "2026-12-08",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "hotScore": 53.8,
+      "category": "policy",
       "tags": [],
       "content": {
-        "basic": "People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the world’s problems? That’s a question the 2026 GenAI for Good Challenge seeks to answer. The competition, created by IEEE and the International Telecommunication Union, pushes teams to build AI solutions to problems identified by the United Nations in three categories: agriculture, climate change, and health care. The inaugural GenAI for Good Challenge, designed by IEEE Humanitarian Technologies and ITU’s Telecommunication Development Sector, garnered mor",
+        "basic": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws. Federal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China. Megaspeed is the Singapore-based compa",
         "highlights": [],
         "scenarios": [],
         "industry": [],
