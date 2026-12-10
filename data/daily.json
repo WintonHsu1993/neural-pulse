@@ -1,21 +1,21 @@
 {
-  "lastUpdate": "2026-12-09",
-  "generatedAt": "2026-12-09T11:52:42.479Z",
+  "lastUpdate": "2026-12-10",
+  "generatedAt": "2026-12-10T14:45:44.792Z",
   "count": 2,
   "data": [
     {
       "id": "aHR0cHM6Ly93d3cudGhl",
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "date": "2026-12-08",
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "date": "2026-12-10",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "hotScore": 56.3,
-      "category": "research",
+      "sourceUrl": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "hotScore": 64.3,
+      "category": "industry",
       "tags": [
-        "Claude"
+        "Gemini"
       ],
       "content": {
-        "basic": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research \"new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols,\" according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, an",
+        "basic": "A stranger AND a coworker said I looked like a bad bitch in the Gentle Monsters. Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top pick, a La Colombe a short walk away, looked great. But as I tried to relay this information to the person I was grabbing coffee with, Gemini kept butting in. And on our short walk to the cafe, the AI first directed me",
         "highlights": [],
         "scenarios": [],
         "industry": [],
@@ -23,16 +23,19 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGhl",
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "date": "2026-12-08",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "hotScore": 53.8,
+      "id": "aHR0cHM6Ly9ibG9nLmdv",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "date": "2026-12-09",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "hotScore": 61.3,
       "category": "policy",
-      "tags": [],
+      "tags": [
+        "Gemini",
+        "Agent"
+      ],
       "content": {
-        "basic": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, accused of funneling chips to China in violation of US export laws. Federal prosecutors allege Shuwei \"Sam\" Shao helped Megaspeed procure servers with Nvidia GPUs while coordinating their shipments to China. Megaspeed is the Singapore-based compa",
+        "basic": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
         "highlights": [],
         "scenarios": [],
         "industry": [],

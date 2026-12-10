@@ -4,8 +4,114 @@
     "to": "2026-12-15"
   },
   "weekKey": "2026-W50",
-  "lastUpdate": "2026-12-09",
-  "generatedAt": "2026-12-09T11:52:42.479Z",
-  "count": 0,
-  "data": []
+  "lastUpdate": "2026-12-10",
+  "generatedAt": "2026-12-10T14:45:44.792Z",
+  "count": 5,
+  "data": [
+    {
+      "id": "aHR0cHM6Ly93d3cudGhl",
+      "rank": 1,
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "date": "2026-12-10",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "hotScore": 64.3,
+      "category": "industry",
+      "tags": [
+        "Gemini"
+      ],
+      "week_key": "2026-W50",
+      "content": {
+        "basic": "A stranger AND a coworker said I looked like a bad bitch in the Gentle Monsters. Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top pick, a La Colombe a short walk away, looked great. But as I tried to relay this information to the person I was grabbing coffee with, Gemini kept butting in. And on our short walk to the cafe, the AI first directed me",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9ibG9nLmdv",
+      "rank": 2,
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "date": "2026-12-09",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "hotScore": 61.3,
+      "category": "policy",
+      "tags": [
+        "Gemini",
+        "Agent"
+      ],
+      "week_key": "2026-W50",
+      "content": {
+        "basic": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGhl",
+      "rank": 3,
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "date": "2026-12-09",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "hotScore": 56.3,
+      "category": "policy",
+      "tags": [
+        "GPT"
+      ],
+      "week_key": "2026-W50",
+      "content": {
+        "basic": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The news arrives a day after reports of updated filings in lawsuits against OpenAI concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25. Families of the victims have acc",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGhl",
+      "rank": 4,
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "date": "2026-12-09",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "hotScore": 56.3,
+      "category": "product",
+      "tags": [
+        "Gemini",
+        "Agent"
+      ],
+      "week_key": "2026-W50",
+      "content": {
+        "basic": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning you can give it a task on one device and check on the results on another. Because it's connected to your Google Workspace, it can pull information from things like your email, documents, and calendar to get things done and help you stay organized. With Minis, you",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9zcGVjdHJ1",
+      "rank": 5,
+      "title": "How to Future-Proof Careers in the Age of AI",
+      "date": "2026-12-09",
+      "source": "IEEE Spectrum",
+      "sourceUrl": "https://spectrum.ieee.org/future-proof-careers-ai",
+      "hotScore": 56.3,
+      "category": "policy",
+      "tags": [],
+      "week_key": "2026-W50",
+      "content": {
+        "basic": "Preuniversity students are watching the rise of artificial intelligence and are wondering: What can I study in college that is future-proof? The premise that AI will substantially reconfigure labor markets is well established. The 2025 World Economic Forum Future of Jobs Report—drawing on responses from more than 1,000 employers across 55 economies—projected that AI-driven structural labor-market churn would affect the equivalent of 22 percent of today’s jobs by 2030. About 170 million roles would be created, the report predicted, but 92 million would be displaced, for a net gain of 78 million",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    }
+  ]
 }
