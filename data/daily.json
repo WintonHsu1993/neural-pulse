@@ -1,21 +1,23 @@
 {
-  "lastUpdate": "2026-12-10",
-  "generatedAt": "2026-12-10T14:45:44.792Z",
+  "lastUpdate": "2026-12-11",
+  "generatedAt": "2026-12-11T15:36:28.262Z",
   "count": 2,
   "data": [
     {
       "id": "aHR0cHM6Ly93d3cudGhl",
-      "title": "I wore Google’s trendy new AI glasses for a week",
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
       "date": "2026-12-10",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "hotScore": 64.3,
-      "category": "industry",
+      "sourceUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "hotScore": 63.8,
+      "category": "product",
       "tags": [
+        "GPT",
+        "Claude",
         "Gemini"
       ],
       "content": {
-        "basic": "A stranger AND a coworker said I looked like a bad bitch in the Gentle Monsters. Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top pick, a La Colombe a short walk away, looked great. But as I tried to relay this information to the person I was grabbing coffee with, Gemini kept butting in. And on our short walk to the cafe, the AI first directed me",
+        "basic": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated hom",
         "highlights": [],
         "scenarios": [],
         "industry": [],
@@ -23,19 +25,16 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9ibG9nLmdv",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "date": "2026-12-09",
-      "source": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "hotScore": 61.3,
-      "category": "policy",
-      "tags": [
-        "Gemini",
-        "Agent"
-      ],
+      "id": "aHR0cHM6Ly93d3cudGhl",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "date": "2026-12-11",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "hotScore": 61.8,
+      "category": "product",
+      "tags": [],
       "content": {
-        "basic": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+        "basic": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. It edited the document today to remove a lot - but not all - of the worrying language. The January 6th Terms of Service now clearly state that Chamberlain Group (CG) does not own your content, and that any AI training on your videos will be opt-in. \"As between you and CG",
         "highlights": [],
         "scenarios": [],
         "industry": [],

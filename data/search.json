@@ -1,10 +1,44 @@
 [
   {
     "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "date": "2026-12-10",
+    "source": "The Verge AI",
+    "hotScore": 63.8,
+    "category": "product",
+    "tags": [
+      "GPT",
+      "Claude",
+      "Gemini"
+    ],
+    "snippet": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for t"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "After outcry, Chamberlain decides it doesn’t own your data",
+    "date": "2026-12-11",
+    "source": "The Verge AI",
+    "hotScore": 61.8,
+    "category": "product",
+    "tags": [],
+    "snippet": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service "
+  },
+  {
+    "id": "aHR0cHM6Ly9zcGVjdHJ1",
+    "title": "Humans Have Rights. Machines Do Not",
+    "date": "2026-12-11",
+    "source": "IEEE Spectrum",
+    "hotScore": 60.5,
+    "category": "policy",
+    "tags": [],
+    "snippet": "This story was originally published by Tech Policy Press. Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy wh"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
     "title": "I wore Google’s trendy new AI glasses for a week",
     "date": "2026-12-10",
     "source": "The Verge AI",
-    "hotScore": 64.3,
+    "hotScore": 56.3,
     "category": "industry",
     "tags": [
       "Gemini"
@@ -12,11 +46,105 @@
     "snippet": "A stranger AND a coworker said I looked like a bad bitch in the Gentle Monsters. Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini."
   },
   {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Gemini in Chrome can now automatically apply saved AI skills",
+    "date": "2026-12-10",
+    "source": "TechCrunch AI",
+    "hotScore": 56.3,
+    "category": "product",
+    "tags": [
+      "Gemini"
+    ],
+    "snippet": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
+  },
+  {
+    "id": "aHR0cHM6Ly9ibG9nLmdv",
+    "title": "Our work with the Farm Bureau to support U.S. farmers",
+    "date": "2026-12-10",
+    "source": "Google AI Blog",
+    "hotScore": 56.3,
+    "category": "startup",
+    "tags": [],
+    "snippet": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGVj",
+    "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+    "date": "2026-12-11",
+    "source": "MIT Technology Review",
+    "hotScore": 55.5,
+    "category": "hardware",
+    "tags": [],
+    "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGVj",
+    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+    "date": "2026-12-11",
+    "source": "MIT Technology Review",
+    "hotScore": 55.5,
+    "category": "hardware",
+    "tags": [],
+    "snippet": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "The minimalist phones are starting to figure it out",
+    "date": "2026-12-11",
+    "source": "The Verge AI",
+    "hotScore": 55.5,
+    "category": "industry",
+    "tags": [],
+    "snippet": "The Light Phone III is one of the phones finding a way to be everything we need, without being a smartphone. | Photo: David Pierce / The Verge For more than a decade now, the team building the Light P"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Meta’s Muse Charm is a little too cute",
+    "date": "2026-12-11",
+    "source": "The Verge AI",
+    "hotScore": 55.5,
+    "category": "hardware",
+    "tags": [],
+    "snippet": "Aw, just look at that guy. The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's fo"
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Nvidia’s stock gives back its Huang bump entirely",
+    "date": "2026-12-11",
+    "source": "TechCrunch AI",
+    "hotScore": 55.5,
+    "category": "hardware",
+    "tags": [],
+    "snippet": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+  },
+  {
+    "id": "aHR0cHM6Ly9ibG9nLmdv",
+    "title": "New updates to SynthID Detector",
+    "date": "2026-12-10",
+    "source": "Google AI Blog",
+    "hotScore": 55,
+    "category": "product",
+    "tags": [],
+    "snippet": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
+  },
+  {
+    "id": "aHR0cHM6Ly9hcnN0ZWNo",
+    "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+    "date": "2026-12-10",
+    "source": "Ars Technica",
+    "hotScore": 53.8,
+    "category": "tech",
+    "tags": [
+      "Gemini"
+    ],
+    "snippet": "Google's model upgrade promises faster and better answers in Gemini Notebook."
+  },
+  {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
     "title": "Try your Google AI Ultra plan in eligible coding agents",
     "date": "2026-12-09",
     "source": "Google AI Blog",
-    "hotScore": 61.3,
+    "hotScore": 53.3,
     "category": "policy",
     "tags": [
       "Gemini",
@@ -26,80 +154,117 @@
   },
   {
     "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-    "date": "2026-12-09",
+    "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+    "date": "2026-12-11",
     "source": "The Verge AI",
-    "hotScore": 56.3,
+    "hotScore": 53,
     "category": "policy",
+    "tags": [],
+    "snippet": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives "
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "date": "2026-12-11",
+    "source": "TechCrunch AI",
+    "hotScore": 53,
+    "category": "startup",
     "tags": [
-      "GPT"
+      "Agent"
     ],
-    "snippet": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and paus"
+    "snippet": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
   },
   {
     "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Google is rolling out its Gemini AI agent for work",
-    "date": "2026-12-09",
+    "title": "Google’s new Gemini transcription models are built right into the app",
+    "date": "2026-12-10",
     "source": "The Verge AI",
-    "hotScore": 56.3,
+    "hotScore": 51.3,
     "category": "product",
     "tags": [
       "Gemini",
       "Agent"
     ],
-    "snippet": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcin"
+    "snippet": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"d"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Cryptography for normies",
+    "date": "2026-12-10",
+    "source": "The Verge AI",
+    "hotScore": 50,
+    "category": "product",
+    "tags": [],
+    "snippet": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of go"
   },
   {
     "id": "aHR0cHM6Ly9zcGVjdHJ1",
     "title": "How to Future-Proof Careers in the Age of AI",
     "date": "2026-12-09",
     "source": "IEEE Spectrum",
-    "hotScore": 56.3,
+    "hotScore": 48.3,
     "category": "policy",
     "tags": [],
     "snippet": "Preuniversity students are watching the rise of artificial intelligence and are wondering: What can I study in college that is future-proof? The premise that AI will substantially reconfigure labor ma"
   },
   {
     "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-    "date": "2026-12-09",
+    "title": "Meet the man who designed Anthropic’s wild corporate structure",
+    "date": "2026-12-10",
     "source": "The Verge AI",
-    "hotScore": 55,
+    "hotScore": 47.5,
     "category": "policy",
-    "tags": [],
-    "snippet": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Fe"
+    "tags": [
+      "Safety"
+    ],
+    "snippet": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and f"
   },
   {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-    "date": "2026-12-09",
+    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+    "date": "2026-12-10",
     "source": "TechCrunch AI",
-    "hotScore": 55,
-    "category": "product",
-    "tags": [
-      "GPT",
-      "Gemini"
-    ],
-    "snippet": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
+    "hotScore": 47.5,
+    "category": "policy",
+    "tags": [],
+    "snippet": "The embattled Nvidia CEO testified in Congress for the third time this month."
   },
   {
-    "id": "aHR0cHM6Ly93d3cud2ly",
-    "title": "Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face",
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
     "date": "2026-12-10",
-    "source": "Wired",
-    "hotScore": 54.3,
+    "source": "TechCrunch AI",
+    "hotScore": 47.5,
     "category": "hardware",
-    "tags": [
-      "Gemini"
-    ],
-    "snippet": "Samsung and Google’s first smart glasses, branded “Intelligent Eyewear,” put the helpful Gemini assistant on your face. But you’re still wearing a camera in public."
+    "tags": [],
+    "snippet": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
+  },
+  {
+    "id": "aHR0cHM6Ly9ibG9nLmdv",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "date": "2026-12-10",
+    "source": "Google AI Blog",
+    "hotScore": 47.5,
+    "category": "research",
+    "tags": [],
+    "snippet": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
+  },
+  {
+    "id": "aHR0cHM6Ly9ibG9nLmdv",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "date": "2026-12-10",
+    "source": "Google AI Blog",
+    "hotScore": 47.5,
+    "category": "research",
+    "tags": [],
+    "snippet": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
   },
   {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
     "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
     "date": "2026-12-09",
     "source": "TechCrunch AI",
-    "hotScore": 53.8,
+    "hotScore": 45.8,
     "category": "startup",
     "tags": [
       "Claude"
@@ -107,11 +272,53 @@
     "snippet": "Anthropic is also releasing a curated page of public artifacts."
   },
   {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+    "date": "2026-12-10",
+    "source": "The Verge AI",
+    "hotScore": 45,
+    "category": "startup",
+    "tags": [],
+    "snippet": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence"
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Google engineer resigns over ‘reckless pace of AI development’",
+    "date": "2026-12-10",
+    "source": "TechCrunch AI",
+    "hotScore": 45,
+    "category": "startup",
+    "tags": [],
+    "snippet": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Instinct brings its AI agent to Google Messages with RCS support",
+    "date": "2026-12-10",
+    "source": "TechCrunch AI",
+    "hotScore": 45,
+    "category": "product",
+    "tags": [
+      "Agent"
+    ],
+    "snippet": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+    "date": "2026-12-10",
+    "source": "TechCrunch AI",
+    "hotScore": 45,
+    "category": "startup",
+    "tags": [],
+    "snippet": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
+  },
+  {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
     "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
     "date": "2026-12-10",
     "source": "TechCrunch AI",
-    "hotScore": 53,
+    "hotScore": 45,
     "category": "startup",
     "tags": [],
     "snippet": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
@@ -121,7 +328,7 @@
     "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
     "date": "2026-12-10",
     "source": "TechCrunch AI",
-    "hotScore": 53,
+    "hotScore": 45,
     "category": "startup",
     "tags": [],
     "snippet": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
@@ -131,7 +338,7 @@
     "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
     "date": "2026-12-09",
     "source": "MIT Technology Review",
-    "hotScore": 52.5,
+    "hotScore": 44.5,
     "category": "research",
     "tags": [],
     "snippet": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop ove"
@@ -141,7 +348,7 @@
     "title": "The Download: AI maps the world, and reverse game theory",
     "date": "2026-12-09",
     "source": "MIT Technology Review",
-    "hotScore": 52.5,
+    "hotScore": 44.5,
     "category": "research",
     "tags": [],
     "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors t"
@@ -151,245 +358,23 @@
     "title": "New Data Center Demos an Energy-Saving Mode",
     "date": "2026-12-09",
     "source": "IEEE Spectrum",
-    "hotScore": 52.5,
+    "hotScore": 44.5,
     "category": "research",
     "tags": [],
     "snippet": "As power-grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid. When it begins opera"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-    "date": "2026-12-09",
-    "source": "TechCrunch AI",
-    "hotScore": 51.3,
-    "category": "product",
-    "tags": [
-      "Gemini"
-    ],
-    "snippet": "Google has launched its own breed of cute little AI helpers."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Nvidia just issued a slew of new warnings about problems with its business",
-    "date": "2026-12-10",
-    "source": "TechCrunch AI",
-    "hotScore": 50.5,
-    "category": "hardware",
-    "tags": [],
-    "snippet": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cud2ly",
-    "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-    "date": "2026-12-10",
-    "source": "Wired",
-    "hotScore": 50.5,
-    "category": "startup",
-    "tags": [
-      "Multimodal",
-      "Robotics"
-    ],
-    "snippet": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-    "date": "2026-12-09",
-    "source": "TechCrunch AI",
-    "hotScore": 50,
-    "category": "policy",
-    "tags": [
-      "Robotics"
-    ],
-    "snippet": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "AI’s Jevons paradox may be losing steam",
-    "date": "2026-12-09",
-    "source": "TechCrunch AI",
-    "hotScore": 50,
-    "category": "research",
-    "tags": [],
-    "snippet": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks."
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "We’re co-designing an AI research assistant for policymakers.",
-    "date": "2026-12-09",
-    "source": "Google AI Blog",
-    "hotScore": 50,
-    "category": "research",
-    "tags": [],
-    "snippet": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
   },
   {
     "id": "aHR0cHM6Ly9zcGVjdHJ1",
     "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
     "date": "2026-12-04",
     "source": "IEEE Spectrum",
-    "hotScore": 49.8,
+    "hotScore": 43.8,
     "category": "research",
     "tags": [
       "Claude",
       "Safety"
     ],
     "snippet": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half "
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-    "date": "2026-12-09",
-    "source": "The Verge AI",
-    "hotScore": 48.8,
-    "category": "hardware",
-    "tags": [
-      "Multimodal"
-    ],
-    "snippet": "New York Governor Kathy Hochul. | AFP via Getty Images New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a swe"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-    "date": "2026-12-08",
-    "source": "The Verge AI",
-    "hotScore": 48.3,
-    "category": "research",
-    "tags": [
-      "Claude"
-    ],
-    "snippet": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in "
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-    "date": "2026-12-09",
-    "source": "TechCrunch AI",
-    "hotScore": 47.5,
-    "category": "hardware",
-    "tags": [],
-    "snippet": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-    "date": "2026-12-08",
-    "source": "The Verge AI",
-    "hotScore": 45.8,
-    "category": "policy",
-    "tags": [],
-    "snippet": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York T"
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "date": "2026-12-08",
-    "source": "Google AI Blog",
-    "hotScore": 45.8,
-    "category": "research",
-    "tags": [
-      "Gemini"
-    ],
-    "snippet": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "The transition to post-quantum cryptography is urgent but confusing",
-    "date": "2026-12-09",
-    "source": "The Verge AI",
-    "hotScore": 45,
-    "category": "industry",
-    "tags": [],
-    "snippet": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerat"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-    "date": "2026-12-09",
-    "source": "TechCrunch AI",
-    "hotScore": 45,
-    "category": "startup",
-    "tags": [],
-    "snippet": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-    "date": "2026-12-09",
-    "source": "TechCrunch AI",
-    "hotScore": 45,
-    "category": "product",
-    "tags": [
-      "Agent"
-    ],
-    "snippet": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-    "date": "2026-12-09",
-    "source": "TechCrunch AI",
-    "hotScore": 45,
-    "category": "startup",
-    "tags": [],
-    "snippet": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-    "date": "2026-12-09",
-    "source": "TechCrunch AI",
-    "hotScore": 45,
-    "category": "startup",
-    "tags": [],
-    "snippet": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center dev"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-    "date": "2026-12-09",
-    "source": "TechCrunch AI",
-    "hotScore": 45,
-    "category": "startup",
-    "tags": [
-      "Agent"
-    ],
-    "snippet": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
-    "date": "2026-12-09",
-    "source": "TechCrunch AI",
-    "hotScore": 45,
-    "category": "startup",
-    "tags": [],
-    "snippet": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-    "date": "2026-12-09",
-    "source": "TechCrunch AI",
-    "hotScore": 45,
-    "category": "product",
-    "tags": [
-      "Robotics"
-    ],
-    "snippet": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to tra"
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-    "date": "2026-11-11",
-    "source": "Google AI Blog",
-    "hotScore": 43.8,
-    "category": "research",
-    "tags": [
-      "Gemini",
-      "Multimodal"
-    ],
-    "snippet": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions."
   },
   {
     "id": "aHR0cHM6Ly9zcGVjdHJ1",
@@ -403,38 +388,55 @@
   },
   {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Former product chief at X launches trust infrastructure startup called Foil",
-    "date": "2026-12-09",
+    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+    "date": "2026-12-10",
     "source": "TechCrunch AI",
     "hotScore": 42.5,
-    "category": "startup",
-    "tags": [
-      "Agent"
-    ],
-    "snippet": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
+    "category": "product",
+    "tags": [],
+    "snippet": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk."
   },
   {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-    "date": "2026-12-09",
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "date": "2026-12-10",
     "source": "TechCrunch AI",
     "hotScore": 42.5,
-    "category": "policy",
+    "category": "hardware",
     "tags": [],
-    "snippet": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
+    "snippet": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Canva’s new AI agent can design across its entire platform",
-    "date": "2026-12-08",
-    "source": "The Verge AI",
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "date": "2026-12-09",
+    "source": "TechCrunch AI",
     "hotScore": 42,
-    "category": "product",
+    "category": "policy",
     "tags": [
-      "Multimodal",
-      "Agent"
+      "Robotics"
     ],
-    "snippet": "Cora can reference templates from across Canva to generate a design. | Image: Canva Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools"
+    "snippet": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "AI’s Jevons paradox may be losing steam",
+    "date": "2026-12-09",
+    "source": "TechCrunch AI",
+    "hotScore": 42,
+    "category": "research",
+    "tags": [],
+    "snippet": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks."
+  },
+  {
+    "id": "aHR0cHM6Ly9ibG9nLmdv",
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "date": "2026-12-09",
+    "source": "Google AI Blog",
+    "hotScore": 42,
+    "category": "research",
+    "tags": [],
+    "snippet": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -459,26 +461,26 @@
     "snippet": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGVj",
-    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-    "date": "2026-12-08",
-    "source": "MIT Technology Review",
-    "hotScore": 39.5,
-    "category": "research",
-    "tags": [],
-    "snippet": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, "
-  },
-  {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
     "date": "2026-12-08",
     "source": "Google AI Blog",
-    "hotScore": 39.5,
-    "category": "policy",
+    "hotScore": 39.8,
+    "category": "research",
     "tags": [
-      "Multimodal"
+      "Gemini"
     ],
-    "snippet": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+    "snippet": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+    "date": "2026-12-09",
+    "source": "TechCrunch AI",
+    "hotScore": 39.5,
+    "category": "hardware",
+    "tags": [],
+    "snippet": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -541,27 +543,5 @@
       "Gemini"
     ],
     "snippet": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf."
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-    "date": "2026-11-12",
-    "source": "Google AI Blog",
-    "hotScore": 38.8,
-    "category": "research",
-    "tags": [
-      "Gemini"
-    ],
-    "snippet": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses."
-  },
-  {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1",
-    "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-    "date": "2026-11-27",
-    "source": "IEEE Spectrum",
-    "hotScore": 38.8,
-    "category": "product",
-    "tags": [],
-    "snippet": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as on"
   }
 ]
