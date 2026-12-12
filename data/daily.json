@@ -1,23 +1,22 @@
 {
-  "lastUpdate": "2026-12-11",
-  "generatedAt": "2026-12-11T15:36:28.262Z",
+  "lastUpdate": "2026-12-12",
+  "generatedAt": "2026-12-12T15:00:03.787Z",
   "count": 2,
   "data": [
     {
       "id": "aHR0cHM6Ly93d3cudGhl",
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "date": "2026-12-10",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "date": "2026-12-11",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "hotScore": 63.8,
-      "category": "product",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "hotScore": 56.3,
+      "category": "industry",
       "tags": [
         "GPT",
-        "Claude",
-        "Gemini"
+        "Multimodal"
       ],
       "content": {
-        "basic": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated hom",
+        "basic": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by wa",
         "highlights": [],
         "scenarios": [],
         "industry": [],
@@ -26,15 +25,19 @@
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhl",
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "date": "2026-12-11",
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "date": "2026-12-10",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "hotScore": 61.8,
+      "sourceUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "hotScore": 55.8,
       "category": "product",
-      "tags": [],
+      "tags": [
+        "GPT",
+        "Claude",
+        "Gemini"
+      ],
       "content": {
-        "basic": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. It edited the document today to remove a lot - but not all - of the worrying language. The January 6th Terms of Service now clearly state that Chamberlain Group (CG) does not own your content, and that any AI training on your videos will be opt-in. \"As between you and CG",
+        "basic": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated hom",
         "highlights": [],
         "scenarios": [],
         "industry": [],

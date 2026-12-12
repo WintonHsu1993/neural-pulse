@@ -4,18 +4,40 @@
     "to": "2026-12-15"
   },
   "weekKey": "2026-W50",
-  "lastUpdate": "2026-12-11",
-  "generatedAt": "2026-12-11T15:36:28.262Z",
+  "lastUpdate": "2026-12-12",
+  "generatedAt": "2026-12-12T15:00:03.787Z",
   "count": 5,
   "data": [
     {
       "id": "aHR0cHM6Ly93d3cudGhl",
       "rank": 1,
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "date": "2026-12-11",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "hotScore": 56.3,
+      "category": "industry",
+      "tags": [
+        "GPT",
+        "Multimodal"
+      ],
+      "week_key": "2026-W50",
+      "content": {
+        "basic": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by wa",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGhl",
+      "rank": 2,
       "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
       "date": "2026-12-10",
       "source": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "hotScore": 63.8,
+      "hotScore": 55.8,
       "category": "product",
       "tags": [
         "GPT",
@@ -33,12 +55,31 @@
     },
     {
       "id": "aHR0cHM6Ly93d3cudGhl",
-      "rank": 2,
+      "rank": 3,
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "date": "2026-12-11",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "hotScore": 55,
+      "category": "hardware",
+      "tags": [],
+      "week_key": "2026-W50",
+      "content": {
+        "basic": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including OpenAI, Nvidia, Kakao, and Apple. C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony. They can provide details like who produced the file, the specific apps or ",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGhl",
+      "rank": 4,
       "title": "After outcry, Chamberlain decides it doesn’t own your data",
       "date": "2026-12-11",
       "source": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "hotScore": 61.8,
+      "hotScore": 53.8,
       "category": "product",
       "tags": [],
       "week_key": "2026-W50",
@@ -51,60 +92,18 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly9zcGVjdHJ1",
-      "rank": 3,
-      "title": "Humans Have Rights. Machines Do Not",
-      "date": "2026-12-11",
-      "source": "IEEE Spectrum",
-      "sourceUrl": "https://spectrum.ieee.org/human-vs-machine-rights",
-      "hotScore": 60.5,
-      "category": "policy",
+      "id": "aHR0cHM6Ly93d3cudGhl",
+      "rank": 5,
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "date": "2026-12-12",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "hotScore": 53,
+      "category": "startup",
       "tags": [],
       "week_key": "2026-W50",
       "content": {
-        "basic": "This story was originally published by Tech Policy Press. Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product — so product-liability law could not touch it. In May 2025, Judge Anne Conway accepted neither. Character.AI’s maneuver is part of a larger ",
-        "highlights": [],
-        "scenarios": [],
-        "industry": [],
-        "future": []
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGhl",
-      "rank": 4,
-      "title": "I wore Google’s trendy new AI glasses for a week",
-      "date": "2026-12-10",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "hotScore": 56.3,
-      "category": "industry",
-      "tags": [
-        "Gemini"
-      ],
-      "week_key": "2026-W50",
-      "content": {
-        "basic": "A stranger AND a coworker said I looked like a bad bitch in the Gentle Monsters. Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top pick, a La Colombe a short walk away, looked great. But as I tried to relay this information to the person I was grabbing coffee with, Gemini kept butting in. And on our short walk to the cafe, the AI first directed me",
-        "highlights": [],
-        "scenarios": [],
-        "industry": [],
-        "future": []
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly90ZWNoY3J1",
-      "rank": 5,
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "date": "2026-12-10",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "hotScore": 56.3,
-      "category": "product",
-      "tags": [
-        "Gemini"
-      ],
-      "week_key": "2026-W50",
-      "content": {
-        "basic": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+        "basic": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet appears instead to be inspired by the kinds of low-budget, fan-made projects that used to go viral every few months. But these newer AI videos lack the heart and homespun ingenuity that can make amateur tributes enjoyable to watch. A few weeks back, 23-year-old Sujal Jais",
         "highlights": [],
         "scenarios": [],
         "industry": [],
