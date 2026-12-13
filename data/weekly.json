@@ -4,17 +4,17 @@
     "to": "2026-12-15"
   },
   "weekKey": "2026-W50",
-  "lastUpdate": "2026-12-12",
-  "generatedAt": "2026-12-12T15:00:03.787Z",
+  "lastUpdate": "2026-12-13",
+  "generatedAt": "2026-12-13T13:45:16.127Z",
   "count": 5,
   "data": [
     {
       "id": "aHR0cHM6Ly93d3cudGhl",
       "rank": 1,
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "date": "2026-12-11",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "date": "2026-12-12",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "sourceUrl": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
       "hotScore": 56.3,
       "category": "industry",
       "tags": [
@@ -23,7 +23,7 @@
       ],
       "week_key": "2026-W50",
       "content": {
-        "basic": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action. In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally by wa",
+        "basic": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed. But buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the massive data centers running them - and certainly not the impact on the communities living in their shadow",
         "highlights": [],
         "scenarios": [],
         "industry": [],
@@ -31,22 +31,20 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGhl",
+      "id": "aHR0cHM6Ly90ZWNoY3J1",
       "rank": 2,
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "date": "2026-12-10",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "hotScore": 55.8,
-      "category": "product",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "date": "2026-12-12",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "hotScore": 55,
+      "category": "policy",
       "tags": [
-        "GPT",
-        "Claude",
-        "Gemini"
+        "Safety"
       ],
       "week_key": "2026-W50",
       "content": {
-        "basic": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated hom",
+        "basic": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
         "highlights": [],
         "scenarios": [],
         "industry": [],
@@ -54,18 +52,18 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGhl",
+      "id": "aHR0cHM6Ly90ZWNoY3J1",
       "rank": 3,
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "date": "2026-12-11",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "date": "2026-12-12",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
       "hotScore": 55,
-      "category": "hardware",
+      "category": "startup",
       "tags": [],
       "week_key": "2026-W50",
       "content": {
-        "basic": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including OpenAI, Nvidia, Kakao, and Apple. C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies like Canon, Nikon, and Sony. They can provide details like who produced the file, the specific apps or ",
+        "basic": "OpenAI reportedly missed most of its revenue targets in November.",
         "highlights": [],
         "scenarios": [],
         "industry": [],
@@ -75,16 +73,18 @@
     {
       "id": "aHR0cHM6Ly93d3cudGhl",
       "rank": 4,
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "date": "2026-12-11",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "date": "2026-12-12",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "hotScore": 53.8,
-      "category": "product",
-      "tags": [],
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "hotScore": 50,
+      "category": "research",
+      "tags": [
+        "Agent"
+      ],
       "week_key": "2026-W50",
       "content": {
-        "basic": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. It edited the document today to remove a lot - but not all - of the worrying language. The January 6th Terms of Service now clearly state that Chamberlain Group (CG) does not own your content, and that any AI training on your videos will be opt-in. \"As between you and CG",
+        "basic": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely. While some of",
         "highlights": [],
         "scenarios": [],
         "industry": [],
@@ -94,16 +94,20 @@
     {
       "id": "aHR0cHM6Ly93d3cudGhl",
       "rank": 5,
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "date": "2026-12-12",
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "date": "2026-12-10",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "hotScore": 53,
-      "category": "startup",
-      "tags": [],
+      "sourceUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "hotScore": 49.8,
+      "category": "product",
+      "tags": [
+        "GPT",
+        "Claude",
+        "Gemini"
+      ],
       "week_key": "2026-W50",
       "content": {
-        "basic": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet appears instead to be inspired by the kinds of low-budget, fan-made projects that used to go viral every few months. But these newer AI videos lack the heart and homespun ingenuity that can make amateur tributes enjoyable to watch. A few weeks back, 23-year-old Sujal Jais",
+        "basic": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated hom",
         "highlights": [],
         "scenarios": [],
         "industry": [],
