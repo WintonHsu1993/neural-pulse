@@ -1,22 +1,22 @@
 {
-  "lastUpdate": "2026-12-13",
-  "generatedAt": "2026-12-13T13:45:16.127Z",
+  "lastUpdate": "2026-12-14",
+  "generatedAt": "2026-12-14T14:44:27.388Z",
   "count": 2,
   "data": [
     {
-      "id": "aHR0cHM6Ly93d3cudGhl",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "date": "2026-12-12",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "hotScore": 56.3,
-      "category": "industry",
+      "id": "aHR0cHM6Ly90ZWNoY3J1",
+      "title": "Claude users’ biggest request is AI safety",
+      "date": "2026-12-13",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "hotScore": 61.3,
+      "category": "policy",
       "tags": [
-        "GPT",
-        "Multimodal"
+        "Claude",
+        "Safety"
       ],
       "content": {
-        "basic": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed. But buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the massive data centers running them - and certainly not the impact on the communities living in their shadow",
+        "basic": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
         "highlights": [],
         "scenarios": [],
         "industry": [],
@@ -24,18 +24,20 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly90ZWNoY3J1",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "date": "2026-12-12",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "hotScore": 55,
-      "category": "policy",
+      "id": "aHR0cHM6Ly93d3cudGhl",
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "date": "2026-12-10",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "hotScore": 49.8,
+      "category": "product",
       "tags": [
-        "Safety"
+        "GPT",
+        "Claude",
+        "Gemini"
       ],
       "content": {
-        "basic": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+        "basic": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated hom",
         "highlights": [],
         "scenarios": [],
         "industry": [],

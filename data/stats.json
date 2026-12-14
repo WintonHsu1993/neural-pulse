@@ -1,22 +1,22 @@
 {
-  "totalArticles": 66,
-  "lastUpdate": "2026-12-13",
+  "totalArticles": 65,
+  "lastUpdate": "2026-12-14",
   "categories": [
     {
       "category": "research",
-      "count": 15
+      "count": 16
     },
     {
       "category": "product",
-      "count": 10
+      "count": 11
     },
     {
       "category": "policy",
-      "count": 8
+      "count": 7
     },
     {
       "category": "startup",
-      "count": 8
+      "count": 7
     },
     {
       "category": "hardware",
@@ -30,7 +30,7 @@
   "sources": [
     {
       "source": "Google AI Blog",
-      "count": 17
+      "count": 19
     },
     {
       "source": "TechCrunch AI",
@@ -38,7 +38,7 @@
     },
     {
       "source": "The Verge AI",
-      "count": 10
+      "count": 9
     },
     {
       "source": "IEEE Spectrum",
@@ -46,7 +46,7 @@
     },
     {
       "source": "MIT Technology Review",
-      "count": 4
+      "count": 3
     }
   ]
 }

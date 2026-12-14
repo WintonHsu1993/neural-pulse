@@ -4,18 +4,63 @@
     "to": "2026-12-15"
   },
   "weekKey": "2026-W50",
-  "lastUpdate": "2026-12-13",
-  "generatedAt": "2026-12-13T13:45:16.127Z",
+  "lastUpdate": "2026-12-14",
+  "generatedAt": "2026-12-14T14:44:27.388Z",
   "count": 5,
   "data": [
     {
-      "id": "aHR0cHM6Ly93d3cudGhl",
+      "id": "aHR0cHM6Ly90ZWNoY3J1",
       "rank": 1,
+      "title": "Claude users’ biggest request is AI safety",
+      "date": "2026-12-13",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "hotScore": 61.3,
+      "category": "policy",
+      "tags": [
+        "Claude",
+        "Safety"
+      ],
+      "week_key": "2026-W50",
+      "content": {
+        "basic": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGhl",
+      "rank": 2,
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "date": "2026-12-10",
+      "source": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "hotScore": 49.8,
+      "category": "product",
+      "tags": [
+        "GPT",
+        "Claude",
+        "Gemini"
+      ],
+      "week_key": "2026-W50",
+      "content": {
+        "basic": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated hom",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cudGhl",
+      "rank": 3,
       "title": "OpenAI’s new water and power numbers are missing the big picture",
       "date": "2026-12-12",
       "source": "The Verge AI",
       "sourceUrl": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "hotScore": 56.3,
+      "hotScore": 48.3,
       "category": "industry",
       "tags": [
         "GPT",
@@ -31,13 +76,35 @@
       }
     },
     {
+      "id": "aHR0cHM6Ly9ibG9nLmdv",
+      "rank": 4,
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "date": "2026-12-09",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "hotScore": 47.3,
+      "category": "policy",
+      "tags": [
+        "Gemini",
+        "Agent"
+      ],
+      "week_key": "2026-W50",
+      "content": {
+        "basic": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    },
+    {
       "id": "aHR0cHM6Ly90ZWNoY3J1",
-      "rank": 2,
+      "rank": 5,
       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
       "date": "2026-12-12",
       "source": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "hotScore": 55,
+      "hotScore": 47,
       "category": "policy",
       "tags": [
         "Safety"
@@ -45,69 +112,6 @@
       "week_key": "2026-W50",
       "content": {
         "basic": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-        "highlights": [],
-        "scenarios": [],
-        "industry": [],
-        "future": []
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly90ZWNoY3J1",
-      "rank": 3,
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "date": "2026-12-12",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "hotScore": 55,
-      "category": "startup",
-      "tags": [],
-      "week_key": "2026-W50",
-      "content": {
-        "basic": "OpenAI reportedly missed most of its revenue targets in November.",
-        "highlights": [],
-        "scenarios": [],
-        "industry": [],
-        "future": []
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGhl",
-      "rank": 4,
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "date": "2026-12-12",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "hotScore": 50,
-      "category": "research",
-      "tags": [
-        "Agent"
-      ],
-      "week_key": "2026-W50",
-      "content": {
-        "basic": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely. While some of",
-        "highlights": [],
-        "scenarios": [],
-        "industry": [],
-        "future": []
-      }
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cudGhl",
-      "rank": 5,
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "date": "2026-12-10",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "hotScore": 49.8,
-      "category": "product",
-      "tags": [
-        "GPT",
-        "Claude",
-        "Gemini"
-      ],
-      "week_key": "2026-W50",
-      "content": {
-        "basic": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated hom",
         "highlights": [],
         "scenarios": [],
         "industry": [],
