@@ -1,10 +1,215 @@
 [
   {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+    "date": "2026-12-15",
+    "source": "The Verge AI",
+    "hotScore": 80.5,
+    "category": "product",
+    "tags": [
+      "GPT",
+      "Claude",
+      "Gemini"
+    ],
+    "snippet": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Bel"
+  },
+  {
+    "id": "aHR0cHM6Ly9ibG9nLmdv",
+    "title": "How scientists really use AI, according to new data",
+    "date": "2026-12-15",
+    "source": "Google AI Blog",
+    "hotScore": 68,
+    "category": "research",
+    "tags": [],
+    "snippet": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions."
+  },
+  {
+    "id": "aHR0cHM6Ly9ibG9nLmdv",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "date": "2026-12-15",
+    "source": "Google AI Blog",
+    "hotScore": 66.8,
+    "category": "research",
+    "tags": [
+      "Gemini"
+    ],
+    "snippet": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation."
+  },
+  {
+    "id": "aHR0cHM6Ly9ibG9nLmdv",
+    "title": "A more helpful creative agent in Google Flow",
+    "date": "2026-12-15",
+    "source": "Google AI Blog",
+    "hotScore": 63,
+    "category": "research",
+    "tags": [
+      "Agent"
+    ],
+    "snippet": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
+  },
+  {
+    "id": "aHR0cHM6Ly9ibG9nLmdv",
+    "title": "3 things we learned from 60 million AI interactions",
+    "date": "2026-12-15",
+    "source": "Google AI Blog",
+    "hotScore": 63,
+    "category": "product",
+    "tags": [],
+    "snippet": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Claude now lets you create widgets on iOS and Android",
+    "date": "2026-12-15",
+    "source": "TechCrunch AI",
+    "hotScore": 61.8,
+    "category": "startup",
+    "tags": [
+      "Claude"
+    ],
+    "snippet": "The company says users can simply describe the widget to Claude, and it'll put one together for you."
+  },
+  {
+    "id": "aHR0cHM6Ly9zcGVjdHJ1",
+    "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+    "date": "2026-12-15",
+    "source": "IEEE Spectrum",
+    "hotScore": 61.8,
+    "category": "hardware",
+    "tags": [
+      "Robotics"
+    ],
+    "snippet": "This article is brought to you by TARSBOT. For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands ma"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "date": "2026-12-14",
+    "source": "The Verge AI",
+    "hotScore": 61.3,
+    "category": "product",
+    "tags": [
+      "GPT"
+    ],
+    "snippet": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speed"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "AI is getting smarter — and better at hiding what it’s up to",
+    "date": "2026-12-15",
+    "source": "The Verge AI",
+    "hotScore": 58,
+    "category": "research",
+    "tags": [
+      "Safety",
+      "Agent"
+    ],
+    "snippet": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found t"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Muse AI now has a Windows app",
+    "date": "2026-12-15",
+    "source": "The Verge AI",
+    "hotScore": 58,
+    "category": "product",
+    "tags": [
+      "Agent"
+    ],
+    "snippet": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the w"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Public’s new trading platform is built around AI",
+    "date": "2026-12-15",
+    "source": "The Verge AI",
+    "hotScore": 58,
+    "category": "product",
+    "tags": [],
+    "snippet": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up "
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "In 2026, AI entertainment was still too sloppy for its own good",
+    "date": "2026-12-15",
+    "source": "The Verge AI",
+    "hotScore": 58,
+    "category": "startup",
+    "tags": [],
+    "snippet": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studio"
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+    "date": "2026-12-15",
+    "source": "The Verge AI",
+    "hotScore": 58,
+    "category": "product",
+    "tags": [],
+    "snippet": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, "
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "date": "2026-12-15",
+    "source": "TechCrunch AI",
+    "hotScore": 58,
+    "category": "policy",
+    "tags": [],
+    "snippet": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws."
+  },
+  {
+    "id": "aHR0cHM6Ly9hcnN0ZWNo",
+    "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+    "date": "2026-12-15",
+    "source": "Ars Technica",
+    "hotScore": 58,
+    "category": "tech",
+    "tags": [],
+    "snippet": "The DeepMind team believes Lyria 4 can be an element of your creative expression."
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cudGhl",
+    "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+    "date": "2026-12-15",
+    "source": "The Verge AI",
+    "hotScore": 56.8,
+    "category": "hardware",
+    "tags": [],
+    "snippet": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past y"
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Google’s new Gemini agent takes on Muse and Instinct",
+    "date": "2026-12-14",
+    "source": "TechCrunch AI",
+    "hotScore": 53.8,
+    "category": "startup",
+    "tags": [
+      "Gemini",
+      "Agent"
+    ],
+    "snippet": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
+  },
+  {
+    "id": "aHR0cHM6Ly9hcnN0ZWNo",
+    "title": "The free Gemini Agent begins rolling out in Gemini app today",
+    "date": "2026-12-14",
+    "source": "Ars Technica",
+    "hotScore": 53.8,
+    "category": "product",
+    "tags": [
+      "Gemini",
+      "Agent"
+    ],
+    "snippet": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows."
+  },
+  {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
     "title": "Claude users’ biggest request is AI safety",
     "date": "2026-12-13",
     "source": "TechCrunch AI",
-    "hotScore": 61.3,
+    "hotScore": 53.3,
     "category": "policy",
     "tags": [
       "Claude",
@@ -14,30 +219,97 @@
   },
   {
     "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-    "date": "2026-12-10",
+    "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+    "date": "2026-12-15",
     "source": "The Verge AI",
-    "hotScore": 49.8,
+    "hotScore": 53,
+    "category": "industry",
+    "tags": [],
+    "snippet": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongsid"
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "date": "2026-12-15",
+    "source": "TechCrunch AI",
+    "hotScore": 53,
+    "category": "startup",
+    "tags": [],
+    "snippet": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "date": "2026-12-15",
+    "source": "TechCrunch AI",
+    "hotScore": 53,
     "category": "product",
     "tags": [
-      "GPT",
-      "Claude",
-      "Gemini"
+      "Agent"
     ],
-    "snippet": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for t"
+    "snippet": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+    "date": "2026-12-15",
+    "source": "TechCrunch AI",
+    "hotScore": 53,
+    "category": "startup",
+    "tags": [],
+    "snippet": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+    "date": "2026-12-15",
+    "source": "TechCrunch AI",
+    "hotScore": 50.5,
+    "category": "policy",
+    "tags": [
+      "Reasoning"
+    ],
+    "snippet": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power."
+  },
+  {
+    "id": "aHR0cHM6Ly93d3cud2ly",
+    "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+    "date": "2026-12-15",
+    "source": "Wired",
+    "hotScore": 50.5,
+    "category": "policy",
+    "tags": [],
+    "snippet": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt."
   },
   {
     "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "OpenAI’s new water and power numbers are missing the big picture",
-    "date": "2026-12-12",
+    "title": "Apple’s iOS 27.3 update expands Siri AI",
+    "date": "2026-12-14",
     "source": "The Verge AI",
-    "hotScore": 48.3,
-    "category": "industry",
-    "tags": [
-      "GPT",
-      "Multimodal"
-    ],
-    "snippet": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this w"
+    "hotScore": 50,
+    "category": "product",
+    "tags": [],
+    "snippet": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since"
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+    "date": "2026-12-14",
+    "source": "TechCrunch AI",
+    "hotScore": 50,
+    "category": "startup",
+    "tags": [],
+    "snippet": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+    "date": "2026-12-14",
+    "source": "TechCrunch AI",
+    "hotScore": 50,
+    "category": "startup",
+    "tags": [],
+    "snippet": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks."
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -54,47 +326,33 @@
   },
   {
     "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "date": "2026-12-12",
+    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+    "date": "2026-12-14",
     "source": "TechCrunch AI",
-    "hotScore": 47,
+    "hotScore": 45,
+    "category": "startup",
+    "tags": [],
+    "snippet": "Perplexity's pivot to enterprise AI is working."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+    "date": "2026-12-14",
+    "source": "TechCrunch AI",
+    "hotScore": 45,
+    "category": "hardware",
+    "tags": [],
+    "snippet": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
+  },
+  {
+    "id": "aHR0cHM6Ly9zcGVjdHJ1",
+    "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers",
+    "date": "2026-12-14",
+    "source": "IEEE Spectrum",
+    "hotScore": 45,
     "category": "policy",
-    "tags": [
-      "Safety"
-    ],
-    "snippet": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "date": "2026-12-12",
-    "source": "TechCrunch AI",
-    "hotScore": 47,
-    "category": "startup",
     "tags": [],
-    "snippet": "OpenAI reportedly missed most of its revenue targets in November."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "There’s more to the AI viking slop that’s circulating the internet",
-    "date": "2026-12-13",
-    "source": "TechCrunch AI",
-    "hotScore": 45,
-    "category": "startup",
-    "tags": [
-      "Multimodal"
-    ],
-    "snippet": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-    "date": "2026-12-13",
-    "source": "TechCrunch AI",
-    "hotScore": 45,
-    "category": "research",
-    "tags": [],
-    "snippet": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+    "snippet": "IEEE launched TryEngineering in 2006, administered by IEEE Educational Activities, with a simple but ambitious goal: make engineering more accessible, understandable, and engaging for preuniversity st"
   },
   {
     "id": "aHR0cHM6Ly9zcGVjdHJ1",
@@ -108,41 +366,6 @@
       "Safety"
     ],
     "snippet": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half "
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "date": "2026-12-13",
-    "source": "TechCrunch AI",
-    "hotScore": 42.5,
-    "category": "product",
-    "tags": [],
-    "snippet": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-    "date": "2026-12-11",
-    "source": "The Verge AI",
-    "hotScore": 42.3,
-    "category": "industry",
-    "tags": [
-      "GPT",
-      "Multimodal"
-    ],
-    "snippet": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke mo"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Gemini in Chrome can now automatically apply saved AI skills",
-    "date": "2026-12-10",
-    "source": "TechCrunch AI",
-    "hotScore": 42.3,
-    "category": "product",
-    "tags": [
-      "Gemini"
-    ],
-    "snippet": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -165,18 +388,6 @@
     "snippet": "Preuniversity students are watching the rise of artificial intelligence and are wondering: What can I study in college that is future-proof? The premise that AI will substantially reconfigure labor ma"
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Researchers derailed AI cyberattacks with video games",
-    "date": "2026-12-12",
-    "source": "The Verge AI",
-    "hotScore": 42,
-    "category": "research",
-    "tags": [
-      "Agent"
-    ],
-    "snippet": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perfor"
-  },
-  {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
     "title": "A more tailored Google Search that’s uniquely yours",
     "date": "2026-11-23",
@@ -189,14 +400,26 @@
     "snippet": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-    "date": "2026-12-11",
-    "source": "The Verge AI",
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "date": "2026-12-12",
+    "source": "TechCrunch AI",
     "hotScore": 41,
-    "category": "hardware",
+    "category": "policy",
+    "tags": [
+      "Safety"
+    ],
+    "snippet": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A"
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "date": "2026-12-12",
+    "source": "TechCrunch AI",
+    "hotScore": 41,
+    "category": "startup",
     "tags": [],
-    "snippet": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed w"
+    "snippet": "OpenAI reportedly missed most of its revenue targets in November."
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -207,28 +430,6 @@
     "category": "product",
     "tags": [],
     "snippet": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "After outcry, Chamberlain decides it doesn’t own your data",
-    "date": "2026-12-11",
-    "source": "The Verge AI",
-    "hotScore": 39.8,
-    "category": "product",
-    "tags": [],
-    "snippet": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service "
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "date": "2026-12-08",
-    "source": "Google AI Blog",
-    "hotScore": 39.8,
-    "category": "research",
-    "tags": [
-      "Gemini"
-    ],
-    "snippet": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -268,31 +469,6 @@
     "snippet": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
   },
   {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "Introducing Tool Retrieval in the Gemini API",
-    "date": "2026-11-19",
-    "source": "Google AI Blog",
-    "hotScore": 38.8,
-    "category": "research",
-    "tags": [
-      "Gemini",
-      "Agent"
-    ],
-    "snippet": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API."
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "Put Gemini to work for you",
-    "date": "2026-11-17",
-    "source": "Google AI Blog",
-    "hotScore": 38.8,
-    "category": "product",
-    "tags": [
-      "Gemini"
-    ],
-    "snippet": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf."
-  },
-  {
     "id": "aHR0cHM6Ly9zcGVjdHJ1",
     "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
     "date": "2026-11-27",
@@ -303,18 +479,8 @@
     "snippet": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as on"
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGVj",
-    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-    "date": "2026-12-09",
-    "source": "MIT Technology Review",
-    "hotScore": 38.5,
-    "category": "research",
-    "tags": [],
-    "snippet": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop ove"
-  },
-  {
     "id": "aHR0cHM6Ly9zcGVjdHJ1",
-    "title": "Humans Have Rights. Machines Do Not",
+    "title": "Humans Have Rights. Machines Do Not.",
     "date": "2026-12-11",
     "source": "IEEE Spectrum",
     "hotScore": 38.5,
@@ -343,26 +509,26 @@
     "snippet": "People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the world’s problems? That’s a question the 2026 GenAI for Go"
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1",
-    "title": "Why a Computer Scientist Thinks Superintelligence Won’t Happen",
-    "date": "2026-11-19",
-    "source": "IEEE Spectrum",
-    "hotScore": 37.5,
-    "category": "research",
-    "tags": [
-      "Safety"
-    ],
-    "snippet": "Many people were caught off guard this past summer when employees of one of the world’s leading AI companies began casually debating whether their products would lead to human extinction. It started w"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "AI fan films have none of their low-budget predecessors’ human charm",
-    "date": "2026-12-12",
-    "source": "The Verge AI",
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "There’s more to the AI Viking slop that’s circulating on the internet",
+    "date": "2026-12-13",
+    "source": "TechCrunch AI",
     "hotScore": 37,
     "category": "startup",
+    "tags": [
+      "Multimodal"
+    ],
+    "snippet": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+  },
+  {
+    "id": "aHR0cHM6Ly90ZWNoY3J1",
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "date": "2026-12-13",
+    "source": "TechCrunch AI",
+    "hotScore": 37,
+    "category": "research",
     "tags": [],
-    "snippet": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the "
+    "snippet": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
   },
   {
     "id": "aHR0cHM6Ly9ibG9nLmdv",
@@ -383,172 +549,5 @@
     "category": "startup",
     "tags": [],
     "snippet": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "The latest AI news we announced in November 2026",
-    "date": "2026-12-03",
-    "source": "Google AI Blog",
-    "hotScore": 35,
-    "category": "product",
-    "tags": [],
-    "snippet": "Here are Google’s latest AI updates from November 2026"
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-    "date": "2026-11-19",
-    "source": "Google AI Blog",
-    "hotScore": 35,
-    "category": "research",
-    "tags": [],
-    "snippet": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Google may have paused its work with data labeling startup Mercor",
-    "date": "2026-12-12",
-    "source": "TechCrunch AI",
-    "hotScore": 34.5,
-    "category": "startup",
-    "tags": [],
-    "snippet": "The news is ostensibly unrelated to accusations about Mercor's business in China."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-    "date": "2026-12-12",
-    "source": "TechCrunch AI",
-    "hotScore": 34.5,
-    "category": "startup",
-    "tags": [
-      "Robotics"
-    ],
-    "snippet": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "We're rolling out a new model training control for Search Services History.",
-    "date": "2026-11-30",
-    "source": "Google AI Blog",
-    "hotScore": 33.8,
-    "category": "product",
-    "tags": [],
-    "snippet": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "How Gemini is changing the game for Golden State's organization and fans.",
-    "date": "2026-11-24",
-    "source": "Google AI Blog",
-    "hotScore": 33.8,
-    "category": "research",
-    "tags": [
-      "Gemini"
-    ],
-    "snippet": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news."
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "The Gemini app is now available on lower-memory Android devices.",
-    "date": "2026-11-18",
-    "source": "Google AI Blog",
-    "hotScore": 33.8,
-    "category": "product",
-    "tags": [
-      "Gemini",
-      "Multimodal"
-    ],
-    "snippet": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today."
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGVj",
-    "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-    "date": "2026-12-11",
-    "source": "MIT Technology Review",
-    "hotScore": 33.5,
-    "category": "hardware",
-    "tags": [],
-    "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGVj",
-    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-    "date": "2026-12-11",
-    "source": "MIT Technology Review",
-    "hotScore": 33.5,
-    "category": "hardware",
-    "tags": [],
-    "snippet": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "The minimalist phones are starting to figure it out",
-    "date": "2026-12-11",
-    "source": "The Verge AI",
-    "hotScore": 33.5,
-    "category": "industry",
-    "tags": [],
-    "snippet": "The Light Phone III is one of the phones finding a way to be everything we need, without being a smartphone. | Photo: David Pierce / The Verge For more than a decade now, the team building the Light P"
-  },
-  {
-    "id": "aHR0cHM6Ly93d3cudGhl",
-    "title": "Meta’s Muse Charm is a little too cute",
-    "date": "2026-12-11",
-    "source": "The Verge AI",
-    "hotScore": 33.5,
-    "category": "hardware",
-    "tags": [],
-    "snippet": "Aw, just look at that guy. The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's fo"
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Jensen Huang had another bad day in Congress",
-    "date": "2026-12-11",
-    "source": "TechCrunch AI",
-    "hotScore": 33.5,
-    "category": "policy",
-    "tags": [],
-    "snippet": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Nvidia’s stock gives back its Huang bump entirely",
-    "date": "2026-12-11",
-    "source": "TechCrunch AI",
-    "hotScore": 33.5,
-    "category": "hardware",
-    "tags": [],
-    "snippet": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
-  },
-  {
-    "id": "aHR0cHM6Ly90ZWNoY3J1",
-    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-    "date": "2026-12-10",
-    "source": "TechCrunch AI",
-    "hotScore": 33.5,
-    "category": "policy",
-    "tags": [],
-    "snippet": "The embattled Nvidia CEO testified in Congress for the third time this month."
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "Playground is expanding to more countries and languages around the world.",
-    "date": "2026-12-10",
-    "source": "Google AI Blog",
-    "hotScore": 33.5,
-    "category": "research",
-    "tags": [],
-    "snippet": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
-  },
-  {
-    "id": "aHR0cHM6Ly9ibG9nLmdv",
-    "title": "Search Live adds new visual responses for your voice conversations.",
-    "date": "2026-12-10",
-    "source": "Google AI Blog",
-    "hotScore": 33.5,
-    "category": "research",
-    "tags": [],
-    "snippet": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
   }
 ]

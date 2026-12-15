@@ -1,52 +1,60 @@
 {
-  "totalArticles": 65,
-  "lastUpdate": "2026-12-14",
+  "totalArticles": 67,
+  "lastUpdate": "2026-12-15",
   "categories": [
     {
-      "category": "research",
-      "count": 16
+      "category": "product",
+      "count": 12
     },
     {
-      "category": "product",
+      "category": "startup",
+      "count": 12
+    },
+    {
+      "category": "research",
       "count": 11
     },
     {
       "category": "policy",
-      "count": 7
-    },
-    {
-      "category": "startup",
-      "count": 7
+      "count": 9
     },
     {
       "category": "hardware",
-      "count": 6
+      "count": 4
+    },
+    {
+      "category": "tech",
+      "count": 1
     },
     {
       "category": "industry",
-      "count": 3
+      "count": 1
     }
   ],
   "sources": [
     {
-      "source": "Google AI Blog",
-      "count": 19
+      "source": "TechCrunch AI",
+      "count": 16
     },
     {
-      "source": "TechCrunch AI",
-      "count": 12
+      "source": "Google AI Blog",
+      "count": 13
     },
     {
       "source": "The Verge AI",
-      "count": 9
+      "count": 10
     },
     {
       "source": "IEEE Spectrum",
-      "count": 7
+      "count": 8
     },
     {
-      "source": "MIT Technology Review",
-      "count": 3
+      "source": "Ars Technica",
+      "count": 2
+    },
+    {
+      "source": "Wired",
+      "count": 1
     }
   ]
 }

@@ -4,40 +4,18 @@
     "to": "2026-12-15"
   },
   "weekKey": "2026-W50",
-  "lastUpdate": "2026-12-14",
-  "generatedAt": "2026-12-14T14:44:27.388Z",
+  "lastUpdate": "2026-12-15",
+  "generatedAt": "2026-12-15T19:46:09.938Z",
   "count": 5,
   "data": [
     {
-      "id": "aHR0cHM6Ly90ZWNoY3J1",
-      "rank": 1,
-      "title": "Claude users’ biggest request is AI safety",
-      "date": "2026-12-13",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "hotScore": 61.3,
-      "category": "policy",
-      "tags": [
-        "Claude",
-        "Safety"
-      ],
-      "week_key": "2026-W50",
-      "content": {
-        "basic": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-        "highlights": [],
-        "scenarios": [],
-        "industry": [],
-        "future": []
-      }
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGhl",
-      "rank": 2,
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "date": "2026-12-10",
+      "rank": 1,
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "date": "2026-12-15",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "hotScore": 49.8,
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "hotScore": 80.5,
       "category": "product",
       "tags": [
         "GPT",
@@ -46,7 +24,7 @@
       ],
       "week_key": "2026-W50",
       "content": {
-        "basic": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated hom",
+        "basic": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from or ask about. Joe, who led Windows Phone and Windows 10 user experience at Microsoft before retiring in 2023, and Alexander, a master's student at Stanford University, built the app in less than a year using Claude Code and OpenAI's Codex. Now it's launching to t",
         "highlights": [],
         "scenarios": [],
         "industry": [],
@@ -54,21 +32,39 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly93d3cudGhl",
+      "id": "aHR0cHM6Ly9ibG9nLmdv",
+      "rank": 2,
+      "title": "How scientists really use AI, according to new data",
+      "date": "2026-12-15",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "hotScore": 68,
+      "category": "research",
+      "tags": [],
+      "week_key": "2026-W50",
+      "content": {
+        "basic": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9ibG9nLmdv",
       "rank": 3,
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "date": "2026-12-12",
-      "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "hotScore": 48.3,
-      "category": "industry",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "date": "2026-12-15",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "hotScore": 66.8,
+      "category": "research",
       "tags": [
-        "GPT",
-        "Multimodal"
+        "Gemini"
       ],
       "week_key": "2026-W50",
       "content": {
-        "basic": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed. But buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the massive data centers running them - and certainly not the impact on the communities living in their shadow",
+        "basic": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
         "highlights": [],
         "scenarios": [],
         "industry": [],
@@ -78,19 +74,18 @@
     {
       "id": "aHR0cHM6Ly9ibG9nLmdv",
       "rank": 4,
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "date": "2026-12-09",
+      "title": "A more helpful creative agent in Google Flow",
+      "date": "2026-12-15",
       "source": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "hotScore": 47.3,
-      "category": "policy",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "hotScore": 63,
+      "category": "research",
       "tags": [
-        "Gemini",
         "Agent"
       ],
       "week_key": "2026-W50",
       "content": {
-        "basic": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+        "basic": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
         "highlights": [],
         "scenarios": [],
         "industry": [],
@@ -98,20 +93,18 @@
       }
     },
     {
-      "id": "aHR0cHM6Ly90ZWNoY3J1",
+      "id": "aHR0cHM6Ly9ibG9nLmdv",
       "rank": 5,
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "date": "2026-12-12",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "hotScore": 47,
-      "category": "policy",
-      "tags": [
-        "Safety"
-      ],
+      "title": "3 things we learned from 60 million AI interactions",
+      "date": "2026-12-15",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "hotScore": 63,
+      "category": "product",
+      "tags": [],
       "week_key": "2026-W50",
       "content": {
-        "basic": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+        "basic": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
         "highlights": [],
         "scenarios": [],
         "industry": [],

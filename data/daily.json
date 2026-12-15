@@ -1,35 +1,15 @@
 {
-  "lastUpdate": "2026-12-14",
-  "generatedAt": "2026-12-14T14:44:27.388Z",
+  "lastUpdate": "2026-12-15",
+  "generatedAt": "2026-12-15T19:46:09.938Z",
   "count": 2,
   "data": [
     {
-      "id": "aHR0cHM6Ly90ZWNoY3J1",
-      "title": "Claude users’ biggest request is AI safety",
-      "date": "2026-12-13",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "hotScore": 61.3,
-      "category": "policy",
-      "tags": [
-        "Claude",
-        "Safety"
-      ],
-      "content": {
-        "basic": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-        "highlights": [],
-        "scenarios": [],
-        "industry": [],
-        "future": []
-      }
-    },
-    {
       "id": "aHR0cHM6Ly93d3cudGhl",
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "date": "2026-12-10",
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "date": "2026-12-15",
       "source": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "hotScore": 49.8,
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "hotScore": 80.5,
       "category": "product",
       "tags": [
         "GPT",
@@ -37,7 +17,24 @@
         "Gemini"
       ],
       "content": {
-        "basic": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated hom",
+        "basic": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from or ask about. Joe, who led Windows Phone and Windows 10 user experience at Microsoft before retiring in 2023, and Alexander, a master's student at Stanford University, built the app in less than a year using Claude Code and OpenAI's Codex. Now it's launching to t",
+        "highlights": [],
+        "scenarios": [],
+        "industry": [],
+        "future": []
+      }
+    },
+    {
+      "id": "aHR0cHM6Ly9ibG9nLmdv",
+      "title": "How scientists really use AI, according to new data",
+      "date": "2026-12-15",
+      "source": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "hotScore": 68,
+      "category": "research",
+      "tags": [],
+      "content": {
+        "basic": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
         "highlights": [],
         "scenarios": [],
         "industry": [],
